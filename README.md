@@ -4,7 +4,7 @@ Road agencies use crash data to decide where to add lights, which roads to redes
 This study rebuilds three common statistics on ten years of crashes in Southeast Michigan and finds that each one,
 read the usual way, points the decision in the wrong direction.
 
-[Project page](https://audreylyu.github.io/michigan-crash-severity/) · [Paper (PDF)](docs/paper.pdf)<!--VIDEO-->
+[Project page](https://audreylyu.github.io/michigan-crash-severity/) · [Paper (PDF)](docs/paper.pdf) · [Video](https://youtu.be/x9Yvdt7KBwQ)
 
 ## Findings
 
