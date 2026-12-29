@@ -12,7 +12,7 @@ import pandas as pd  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 T, DOCS = ROOT / "outputs" / "tables", ROOT / "docs"
-ACC, MARK, GREY, INK, SOFT = "#1d35f0", "#e8321a", "#a9a9bf", "#12123a", "#5b5b74"
+ACC, MARK, GREY, INK, SOFT = "#48636f", "#a3604f", "#b4bcc0", "#2f2926", "#6b615a"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"], "font.size": 11, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.edgecolor": SOFT, "axes.labelcolor": INK, "xtick.color": SOFT, "ytick.color": INK, "text.color": INK, "svg.fonttype": "path"})
 
@@ -31,7 +31,7 @@ def hours():
         y = 100 * d[d.scope.eq(scope)].set_index("hour").share.loc[order]
         ax.plot(range(24), y.to_numpy(), color=color, lw=2.4)
         ax.text(*((6.4, 4.0) if color == ACC else (8.3, 1.7)), label, color=color if color == ACC else SOFT, ha="right" if color == ACC else "left", fontweight="bold" if color == ACC else "normal")
-    ax.axvspan(9.5, 17.5, color="#e8edf2", zorder=0)
+    ax.axvspan(9.5, 17.5, color="#eaeeef", zorder=0)
     ax.set_xticks([0, 6, 12, 18], ["noon", "6 p.m.", "midnight", "6 a.m."])
     ax.set_xlim(0, 23)
     ax.set_ylim(0)
@@ -82,7 +82,7 @@ def stages(m):
     fig, ax = plt.subplots(figsize=(5.8, 2.5))
     v = [float(m["ASFZeroRegion"]), float(m["ASFOneRegion"]), 100.0]
     for k, x in enumerate(v):
-        ax.barh(k, 100, color="#edf0f2", height=0.6)
+        ax.barh(k, 100, color="#eaeeef", height=0.6)
         ax.barh(k, x, color=ACC, height=0.6)
         ax.text(x + 1.5 if x < 90 else 98, k, f"{x:.0f}%", va="center", ha="left" if x < 90 else "right", color=INK if x < 90 else "white", fontweight="bold")
     ax.set_yticks(range(3), ["Before the crash:\nroad, place, time", "At notification:\nwho, light, weather", "After investigation:\nalcohol, belts, speed"])

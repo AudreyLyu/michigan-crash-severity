@@ -2,23 +2,23 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="theme-color" content="#0d0c14">
+<meta name="theme-color" content="#434e56">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Night, darkness and road features in 1.3 million crashes | Audrey Lyu</title>
 <meta name="description" content="Three common crash statistics point road agencies the wrong way. A study of 1.3 million Michigan crashes, with code, paper and video.">
-<meta property="og:image" content="https://audreylyu.github.io/michigan-crash-severity/img/video.jpg">
+<meta property="og:image" content="https://audreylyu.github.io/michigan-crash-severity/img/video.jpg?v=3">
 <meta property="og:title" content="Night, darkness and road features in 1.3 million crashes">
 <meta property="og:description" content="Three common crash statistics point road agencies the wrong way.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231d35f0'/><circle cx='16' cy='16' r='5' fill='white'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='15' fill='%231b1918'/><circle cx='16' cy='16' r='5' fill='%23d8ae9c'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Hanken+Grotesk:wght@400;500;650&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="site.css?v=3">
 <style>
 .budget { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px 44px; align-items: center; }
-.budget label { font-weight: 600; color: var(--ink); display: block; } .budget output { font: 400 58px/1.05 var(--serif); color: var(--ink); display: block; margin: 4px 0 8px; }
+.budget label { font-weight: 600; color: var(--ink); display: block; } .budget output { font: 400 48px/1.1 var(--serif); color: var(--ink); display: block; margin: 4px 0 8px; }
 .budget input[type=range] { width: 100%; accent-color: var(--accent); height: 28px; } .meter { margin: 20px 0 0; }
-.meter div { display: flex; justify-content: space-between; font-size: 16.5px; } .meter b { font: 400 38px/1 var(--serif); }
-.meter i { display: block; height: 14px; border-radius: 99px; background: #e4e4ec; margin-top: 6px; position: relative; } .meter i span { position: absolute; inset: 0 auto 0 0; border-radius: 99px; }
+.meter div { display: flex; justify-content: space-between; font-size: 16px; } .meter b { font: 400 30px/1.1 var(--serif); }
+.meter i { display: block; height: 10px; border-radius: 99px; background: #ddd5ca; margin-top: 6px; position: relative; } .meter i span { position: absolute; inset: 0 auto 0 0; border-radius: 99px; }
 .hist b { color: var(--accent); } .hist i span { background: var(--accent); } .scr b { color: var(--mark); } .scr i span { background: var(--mark); }
 #curve text { font-family: var(--sans); }
 @media (max-width: 760px) { .budget { grid-template-columns: minmax(0, 1fr); } }
@@ -40,7 +40,7 @@
     <li><a href="https://youtu.be/x9Yvdt7KBwQ">Watch the video</a></li>
   </ul>
   </div>
-  <img class="art" src="img/dots.svg" width="1000" height="1000" alt="Crashes by hour drawn as dots around a 24-hour clock. The night hours are short; the red ring of severe crashes stays almost complete.">
+  <img class="art" src="img/dots.svg?v=3" width="1080" height="1020" alt="Share of severe crashes in every hour, drawn as bars around a 24-hour clock. The night hours, in pink, are the longest; 2 a.m. is the worst at 4.3%.">
 </div></header>
 </div>
 <main id="main">
@@ -102,7 +102,7 @@
 
 <section id="video"><div class="wrap">
   <h2>Video walkthrough</h2>
-  <a class="video" href="https://youtu.be/x9Yvdt7KBwQ"><img src="img/video.jpg" alt=""><span>Watch on YouTube, 4:39</span></a>
+  <a class="video" href="https://youtu.be/x9Yvdt7KBwQ"><img src="img/video.jpg?v=3" alt=""><span>Watch on YouTube, 4:39</span></a>
 </div></section>
 
 <section id="run"><div class="wrap">
@@ -129,12 +129,12 @@ const X = b => 48 + b * 10, Y = v => 316 - v * 3.45, el = id => document.getElem
 const path = (d, c, w, dash) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`;
 const line = v => v.slice(0, 51).map((y, i) => `${i ? "L" : "M"}${X(i)} ${Y(y).toFixed(1)}`).join("");
 let g = "";
-for (const t of [0, 20, 40, 60, 80]) g += `<path d="M48 ${Y(t)}H548" stroke="#e4e4ec"/><text x="40" y="${Y(t) + 5}" text-anchor="end" font-size="14" fill="#5b5b74">${t}%</text>`;
-for (const t of [0, 10, 20, 30, 40, 50]) g += `<text x="${X(t)}" y="338" text-anchor="middle" font-size="14" fill="#5b5b74">${t}%</text>`;
-g += `<text x="298" y="357" text-anchor="middle" font-size="14" fill="#5b5b74">share of candidate miles</text><text x="48" y="16" font-size="14" fill="#5b5b74">severe crashes of 2021–2025 covered</text>`;
-g += path(`M${X(0)} ${Y(0)}L${X(50)} ${Y(50)}`, "#8d8da3", 1.5, "5 5") + path(line(SCREEN), "#e8321a", 3) + path(line(HISTORY), "#1d35f0", 3);
-g += `<text x="${X(33)}" y="${Y(74)}" font-size="16" font-weight="600" fill="#1d35f0" text-anchor="end">crash history</text><text x="${X(50)}" y="${Y(18)}" font-size="16" font-weight="600" fill="#e8321a" text-anchor="end">screen’s order</text><text x="${X(41)}" y="${Y(47)}" font-size="14" fill="#5b5b74" text-anchor="end">random</text>`;
-g += `<path id="cur" stroke="#12123a" stroke-width="1"/><circle id="ch" r="6" fill="#1d35f0"/><circle id="cs" r="6" fill="#e8321a"/>`;
+for (const t of [0, 20, 40, 60, 80]) g += `<path d="M48 ${Y(t)}H548" stroke="#ddd5ca"/><text x="40" y="${Y(t) + 5}" text-anchor="end" font-size="14" fill="#6b615a">${t}%</text>`;
+for (const t of [0, 10, 20, 30, 40, 50]) g += `<text x="${X(t)}" y="338" text-anchor="middle" font-size="14" fill="#6b615a">${t}%</text>`;
+g += `<text x="298" y="357" text-anchor="middle" font-size="14" fill="#6b615a">share of candidate miles</text><text x="48" y="16" font-size="14" fill="#6b615a">severe crashes of 2021–2025 covered</text>`;
+g += path(`M${X(0)} ${Y(0)}L${X(50)} ${Y(50)}`, "#a39a90", 1.5, "5 5") + path(line(SCREEN), "#a3604f", 3) + path(line(HISTORY), "#48636f", 3);
+g += `<text x="${X(33)}" y="${Y(74)}" font-size="16" font-weight="600" fill="#48636f" text-anchor="end">crash history</text><text x="${X(50)}" y="${Y(18)}" font-size="16" font-weight="600" fill="#a3604f" text-anchor="end">screen’s order</text><text x="${X(41)}" y="${Y(47)}" font-size="14" fill="#6b615a" text-anchor="end">random</text>`;
+g += `<path id="cur" stroke="#2f2926" stroke-width="1"/><circle id="ch" r="6" fill="#48636f"/><circle id="cs" r="6" fill="#a3604f"/>`;
 el("curve").innerHTML = g;
 function show() {
   const b = +el("b").value, h = HISTORY[b], s = SCREEN[b];
