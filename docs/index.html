@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night, darkness and road features in 1.3 million crashes | Audrey Lyu</title>
+<meta name="description" content="Three common crash statistics point road agencies the wrong way. A study of 1.3 million Michigan crashes, with code, paper and video.">
+<meta property="og:title" content="Night, darkness and road features in 1.3 million crashes">
+<meta property="og:description" content="Three common crash statistics point road agencies the wrong way.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b6b61'/><path d='M7 22h18M9 17h11M11 12h6' stroke='white' stroke-width='3'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.budget { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px 44px; align-items: center; }
+.budget label { font-weight: 600; color: var(--ink); display: block; } .budget output { font: 600 30px/1.2 var(--serif); color: var(--ink); display: block; margin: 4px 0 8px; }
+.budget input[type=range] { width: 100%; accent-color: var(--accent); height: 28px; } .meter { margin: 20px 0 0; }
+.meter div { display: flex; justify-content: space-between; font-size: 16.5px; } .meter b { font: 600 24px/1.1 var(--serif); }
+.meter i { display: block; height: 12px; border-radius: 2px; background: #e6eaed; margin-top: 6px; position: relative; } .meter i span { position: absolute; inset: 0 auto 0 0; border-radius: 2px; }
+.hist b { color: var(--accent); } .hist i span { background: var(--accent); } .scr b { color: var(--mark); } .scr i span { background: var(--mark); }
+#curve text { font-family: var(--sans); }
+@media (max-width: 760px) { .budget { grid-template-columns: minmax(0, 1fr); } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="bar" aria-label="Site"><div class="wrap">
+  <a class="home" href="https://audreylyu.github.io/">Audrey Lyu</a>
+  <a href="#findings">Findings</a><a href="#method">Method</a><!--VIDEO-NAV--><a href="#run">Run it</a>
+</div></nav>
+<main id="main">
+<header class="top"><div class="wrap">
+  <h1>Three crash statistics that point the wrong way</h1>
+  <p class="lede">Road agencies use crash data to decide where to add lights, which roads to redesign, and how to respond to a crash. I rebuilt three common statistics on 1.3 million crashes in Southeast Michigan. Each one now gives different advice.</p>
+  <ul class="links">
+    <li class="main"><a href="paper.pdf">Read the paper</a></li>
+    <li><a href="https://github.com/AudreyLyu/michigan-crash-severity">See the code</a></li>
+    <!--VIDEO-BUTTON-->
+  </ul>
+</div></header>
+
+<section aria-labelledby="h-b"><div class="wrap">
+  <h2 id="h-b">You can redesign some of the roads. Which ones?</h2>
+  <p>A public screen lists 1,403 miles of road with more lanes than their traffic needs. Suppose an agency chose at the end of 2020. How many of the severe crashes of the next five years happened on the roads it picked?</p>
+  <div class="budget">
+    <div>
+      <label for="b">Share of the candidate miles</label>
+      <output id="bv" for="b">10%</output>
+      <input id="b" type="range" min="1" max="50" value="10">
+      <div class="meter hist"><div><span>Chosen by crash history</span><b id="h">0%</b></div><i><span id="hb"></span></i></div>
+      <div class="meter scr"><div><span>Chosen in the screen’s order</span><b id="s">0%</b></div><i><span id="sb"></span></i></div>
+      <p id="say" style="margin-top:18px" aria-live="polite"></p>
+    </div>
+    <svg id="curve" viewBox="0 0 560 360" role="img" aria-label="Share of later severe crashes covered, by share of candidate miles. Crash history rises steeply; the screen's order stays below the diagonal of a random choice."></svg>
+  </div>
+  <figcaption>Severe means that someone was killed or seriously injured. Crash history is an Empirical Bayes estimate from 2016–2020; the count is 2,671 severe crashes in 2021–2025. <a href="capture_curves.csv">Download the curves</a>.</figcaption>
+</div></section>
+
+<section id="findings"><div class="wrap">
+  <h2>What the data shows</h2>
+  <div class="findings">
+    <div class="finding">
+      <div><h3>In darkness, crashes are more severe for pedestrians, not for others</h3>
+      <p>At the same hour of the day, a pedestrian crash in darkness has 1.71 times the odds of a severe outcome of one in daylight. Other crashes show no increase. A model of the whole region hides this, because 28% of crashes on dark, unlit roads are collisions with deer, which rarely hurt anyone.</p></div>
+      <figure class="frame"><img src="img/darkness.svg" alt="Odds ratios of a severe outcome in darkness against daylight. Pedestrians are above 1 in the region and in Detroit; other crashes are slightly below 1."></figure>
+    </div>
+    <div class="finding">
+      <div><h3>Night crashes are twice as likely to be severe, and the report explains only part of it</h3>
+      <p>The odds of a severe outcome are 2.34 times as high at night as at midday. More violent collisions, impaired drivers and darkness account for 44% of the gap, measured on the log-odds scale.</p></div>
+      <figure class="frame"><img src="img/hours.svg" alt="Share of severe crashes by hour in Detroit and the seven counties. It peaks after midnight and is lowest around 9 in the morning."></figure>
+    </div>
+    <div class="finding">
+      <div><h3>A road’s own record predicts its crashes better than anything on the map</h3>
+      <p>Models with road class, owner, traffic and pavement cut the prediction error by almost half. The road’s own earlier crashes cut it by 60%, and adding the road data to them brings almost nothing more.</p></div>
+      <figure class="frame"><img src="img/counts.svg" alt="Prediction error of five models of crash counts. The road's own history has the lowest error."></figure>
+    </div>
+    <div class="finding">
+      <div><h3>How bad a crash will be is hard to know in advance</h3>
+      <p>Before a crash, a model has only 8% of the skill it reaches with the full police report. With the first notification it has 76%, because severity depends on who is involved.</p></div>
+      <figure class="frame"><img src="img/stages.svg" alt="Skill of the severity model before the crash, at notification and after the investigation."></figure>
+    </div>
+  </div>
+</div></section>
+
+<section id="method"><div class="wrap">
+  <h2>How it was done</h2>
+  <dl class="steps">
+    <div><dt>Link</dt><dd>Four public layers are joined by route and milepoint. 98.7% of 1,324,813 crashes land on one road segment, and 99.99% of those lie within 15 m of it.</dd></div>
+    <div><dt>Hold the clock</dt><dd>At 6 p.m. it is light in June and dark in December. Comparing the same hour across seasons separates darkness from late-night traffic.</dd></div>
+    <div><dt>Split the gap</dt><dd>A decomposition for logistic models (KHB) shares the night gap among six groups of causes, with intervals from resampled days.</dd></div>
+    <div><dt>Play it forward</dt><dd>Rankings use data up to 2020 and are scored on what happened from 2021 to 2025, with intervals from resampled routes.</dd></div>
+    <div><dt>Challenge it</dt><dd>Boosted trees and a graph neural network compete with crash history. Combined with it, they cover 2.7 to 3.6 points more of the severe crashes on a tenth of the miles.</dd></div>
+    <div><dt>Check the text</dt><dd>Every number in the paper is written by a script, which also stops if a statement in the text no longer holds.</dd></div>
+  </dl>
+</div></section>
+<!--VIDEO-SECTION-->
+<section id="run"><div class="wrap">
+  <h2>Run it yourself</h2>
+<pre>git clone https://github.com/AudreyLyu/michigan-crash-severity
+cd michigan-crash-severity
+conda env create -f environment.yml
+conda activate crash-severity
+pytest               # checks that need no data
+make download        # four public layers, about 650 MB
+make -j3 tables      # every result table
+make paper           # numbers, figures and the PDF</pre>
+  <p>These are associations in one region, from reported crashes. Traffic is modeled and exists only for the screened roads, so nothing here is a risk per trip.</p>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p>By Audrey Lyu, 2026. This independent study grew out of a team project in Data Science and Analytics (DSA 6000) at Wayne State University. The code here is my own. Thanks to my teammates Ashana Durham, Louis Scarozza and Ted Tansley.</p>
+  <p>Data: Southeast Michigan Council of Governments (SEMCOG), used under its <a href="https://maps-semcog.opendata.arcgis.com/pages/copyright-license-agreement">license agreement</a>. Copyright © 2026 SEMCOG. All Rights Reserved. Reproduction or Use Without Permission is Prohibited.</p>
+</div></footer>
+<script src="data.js"></script>
+<script>
+const X = b => 48 + b * 10, Y = v => 316 - v * 3.45, el = id => document.getElementById(id), NS = "http://www.w3.org/2000/svg";
+const path = (d, c, w, dash) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`;
+const line = v => v.slice(0, 51).map((y, i) => `${i ? "L" : "M"}${X(i)} ${Y(y).toFixed(1)}`).join("");
+let g = "";
+for (const t of [0, 20, 40, 60, 80]) g += `<path d="M48 ${Y(t)}H548" stroke="#e3e7ea"/><text x="40" y="${Y(t) + 5}" text-anchor="end" font-size="14" fill="#566370">${t}%</text>`;
+for (const t of [0, 10, 20, 30, 40, 50]) g += `<text x="${X(t)}" y="338" text-anchor="middle" font-size="14" fill="#566370">${t}%</text>`;
+g += `<text x="298" y="357" text-anchor="middle" font-size="14" fill="#566370">share of candidate miles</text><text x="48" y="16" font-size="14" fill="#566370">severe crashes of 2021–2025 covered</text>`;
+g += path(`M${X(0)} ${Y(0)}L${X(50)} ${Y(50)}`, "#8b97a1", 1.5, "5 5") + path(line(SCREEN), "#c2492f", 3) + path(line(HISTORY), "#0b6b61", 3);
+g += `<text x="${X(33)}" y="${Y(74)}" font-size="16" font-weight="600" fill="#0b6b61" text-anchor="end">crash history</text><text x="${X(50)}" y="${Y(18)}" font-size="16" font-weight="600" fill="#c2492f" text-anchor="end">screen’s order</text><text x="${X(41)}" y="${Y(47)}" font-size="14" fill="#566370" text-anchor="end">random</text>`;
+g += `<path id="cur" stroke="#13263a" stroke-width="1"/><circle id="ch" r="6" fill="#0b6b61"/><circle id="cs" r="6" fill="#c2492f"/>`;
+el("curve").innerHTML = g;
+function show() {
+  const b = +el("b").value, h = HISTORY[b], s = SCREEN[b];
+  el("bv").textContent = `${b}%`; el("h").textContent = `${h.toFixed(0)}%`; el("s").textContent = `${s.toFixed(0)}%`;
+  el("hb").style.width = `${h}%`; el("sb").style.width = `${s}%`;
+  el("say").textContent = `On the same number of miles, crash history covers ${(h / s).toFixed(1)} times as many severe crashes. A random choice would cover ${b}%.`;
+  el("cur").setAttribute("d", `M${X(b)} ${Y(0)}V${Y(h)}`);
+  for (const [id, v] of [["ch", h], ["cs", s]]) { el(id).setAttribute("cx", X(b)); el(id).setAttribute("cy", Y(v)); }
+}
+el("b").addEventListener("input", show); show();
+</script>
+</body>
+</html>

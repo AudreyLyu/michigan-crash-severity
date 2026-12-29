@@ -1,0 +1,22 @@
+scope,model,term,OR,lo,hi,p,n,ka,share_single_vehicle,share_of_dark_unlit
+Detroit,A: no deer term,light_dark_unlit,1.24,1.0806,1.423,0.0021782,,,,
+Detroit,A: no deer term,light_dark_lit,1.2595,1.1467,1.3835,1.4445e-06,,,,
+Detroit,A: no deer term,light_dawn_dusk,1.1466,1.0017,1.3124,0.047134,,,,
+Detroit,A: no deer term,tod_4_Night(22-5),1.929,1.7112,2.1746,6.1959e-27,,,,
+Detroit,context,deer crashes,,,,,127,0,0.75591,0.00058824
+Seven counties,A: no deer term,light_dark_unlit,0.90763,0.85392,0.96471,0.001844,,,,
+Seven counties,A: no deer term,light_dark_lit,1.0769,1.0226,1.1342,0.0050023,,,,
+Seven counties,A: no deer term,light_dawn_dusk,1.0094,0.93705,1.0874,0.80502,,,,
+Seven counties,A: no deer term,tod_4_Night(22-5),1.6345,1.534,1.7415,4.9104e-52,,,,
+Seven counties,B: + deer indicator,light_dark_unlit,1.1516,1.0829,1.2248,6.9425e-06,,,,
+Seven counties,B: + deer indicator,light_dark_lit,1.131,1.0736,1.1915,3.6339e-06,,,,
+Seven counties,B: + deer indicator,light_dawn_dusk,1.118,1.0374,1.2048,0.0034668,,,,
+Seven counties,B: + deer indicator,tod_4_Night(22-5),1.6117,1.5112,1.719,8.3114e-48,,,,
+Seven counties,B: + deer indicator,DEER,0.058452,0.048421,0.070561,4.9074e-192,,,,
+Seven counties,C: + deer x darkness,light_dark_unlit,1.1607,1.0913,1.2345,2.1664e-06,,,,
+Seven counties,C: + deer x darkness,light_dark_lit,1.1327,1.0751,1.1934,2.9089e-06,,,,
+Seven counties,C: + deer x darkness,light_dawn_dusk,1.1139,1.0336,1.2003,0.0047005,,,,
+Seven counties,C: + deer x darkness,tod_4_Night(22-5),1.6105,1.5101,1.7177,1.1965e-47,,,,
+Seven counties,C: + deer x darkness,DEER,0.083876,0.062868,0.1119,1.056e-63,,,,
+Seven counties,C: + deer x darkness,dark_unlit_x_deer,0.55708,0.37872,0.81946,0.0029666,,,,
+Seven counties,context,deer crashes,,,,,66233,112,0.96737,0.28329

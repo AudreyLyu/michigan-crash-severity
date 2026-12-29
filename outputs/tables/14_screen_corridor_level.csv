@@ -1,0 +1,17 @@
+scope,level,ranking,budget_share_of_miles,captured_share,corridors
+Seven counties,corridor,screen order (random within category),0.05,0.032752,6347
+Seven counties,corridor,screen order (random within category),0.1,0.066681,6347
+Seven counties,corridor,screen order (random within category),0.2,0.13356,6347
+Seven counties,corridor,screen order (random within category),0.3,0.19942,6347
+Seven counties,corridor,"Empirical Bayes, all crashes",0.05,0.15125,6347
+Seven counties,corridor,"Empirical Bayes, all crashes",0.1,0.26469,6347
+Seven counties,corridor,"Empirical Bayes, all crashes",0.2,0.43804,6347
+Seven counties,corridor,"Empirical Bayes, all crashes",0.3,0.57432,6347
+Detroit,corridor,screen order (random within category),0.05,0.030536,2577
+Detroit,corridor,screen order (random within category),0.1,0.062449,2577
+Detroit,corridor,screen order (random within category),0.2,0.12666,2577
+Detroit,corridor,screen order (random within category),0.3,0.18892,2577
+Detroit,corridor,"Empirical Bayes, all crashes",0.05,0.1803,2577
+Detroit,corridor,"Empirical Bayes, all crashes",0.1,0.29727,2577
+Detroit,corridor,"Empirical Bayes, all crashes",0.2,0.48813,2577
+Detroit,corridor,"Empirical Bayes, all crashes",0.3,0.62709,2577

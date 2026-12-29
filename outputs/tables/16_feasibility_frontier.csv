@@ -1,0 +1,61 @@
+scope,budget,ranking,lam,captured,mean_category,share_cat12
+Seven counties,0.1,EB with feasibility penalty,0,0.31898,3.4086,0.30165
+Seven counties,0.1,EB with feasibility penalty,0.05,0.31973,3.2308,0.35033
+Seven counties,0.1,EB with feasibility penalty,0.1,0.3201,3.0606,0.40143
+Seven counties,0.1,EB with feasibility penalty,0.2,0.30401,2.7021,0.51043
+Seven counties,0.1,EB with feasibility penalty,0.3,0.29165,2.331,0.62319
+Seven counties,0.1,EB with feasibility penalty,0.5,0.24785,1.7689,0.80297
+Seven counties,0.1,EB with feasibility penalty,0.75,0.231,1.442,0.9217
+Seven counties,0.1,EB with feasibility penalty,1,0.21003,1.2672,0.96982
+Seven counties,0.1,EB with feasibility penalty,1.5,0.18345,1.1151,0.99856
+Seven counties,0.1,EB with feasibility penalty,2,0.16398,1.0324,1
+Seven counties,0.1,EB with feasibility penalty,3,0.14788,1.0016,1
+Seven counties,0.1,EB with feasibility penalty,5,0.14826,1,1
+Seven counties,0.1,EB with feasibility penalty,10,0.14826,1,1
+Seven counties,0.1,EB with feasibility penalty,1e+06,0.14826,1,1
+Seven counties,0.1,screen order (random within category),,0.066544,1,1
+Seven counties,0.2,EB with feasibility penalty,0,0.49832,3.2474,0.35161
+Seven counties,0.2,EB with feasibility penalty,0.05,0.49607,3.1078,0.39268
+Seven counties,0.2,EB with feasibility penalty,0.1,0.49158,2.9723,0.43171
+Seven counties,0.2,EB with feasibility penalty,0.2,0.47286,2.6787,0.5189
+Seven counties,0.2,EB with feasibility penalty,0.3,0.46387,2.3736,0.60839
+Seven counties,0.2,EB with feasibility penalty,0.5,0.42156,1.9021,0.75557
+Seven counties,0.2,EB with feasibility penalty,0.75,0.36428,1.5292,0.8808
+Seven counties,0.2,EB with feasibility penalty,1,0.33433,1.3549,0.94344
+Seven counties,0.2,EB with feasibility penalty,1.5,0.27892,1.1643,0.99353
+Seven counties,0.2,EB with feasibility penalty,2,0.25534,1.0812,0.99986
+Seven counties,0.2,EB with feasibility penalty,3,0.20966,1.0069,1
+Seven counties,0.2,EB with feasibility penalty,5,0.20329,1,1
+Seven counties,0.2,EB with feasibility penalty,10,0.20329,1,1
+Seven counties,0.2,EB with feasibility penalty,1e+06,0.20329,1,1
+Seven counties,0.2,screen order (random within category),,0.13297,1,1
+Detroit,0.1,EB with feasibility penalty,0,0.35702,2.9025,0.47825
+Detroit,0.1,EB with feasibility penalty,0.05,0.34725,2.7245,0.53133
+Detroit,0.1,EB with feasibility penalty,0.1,0.34281,2.5212,0.58995
+Detroit,0.1,EB with feasibility penalty,0.2,0.32948,2.1909,0.68439
+Detroit,0.1,EB with feasibility penalty,0.3,0.30995,1.846,0.79273
+Detroit,0.1,EB with feasibility penalty,0.5,0.27709,1.4771,0.90432
+Detroit,0.1,EB with feasibility penalty,0.75,0.24778,1.2383,0.9764
+Detroit,0.1,EB with feasibility penalty,1,0.22647,1.1528,0.99238
+Detroit,0.1,EB with feasibility penalty,1.5,0.19183,1.0432,0.99978
+Detroit,0.1,EB with feasibility penalty,2,0.17052,1.0071,1
+Detroit,0.1,EB with feasibility penalty,3,0.16519,1,1
+Detroit,0.1,EB with feasibility penalty,5,0.16519,1,1
+Detroit,0.1,EB with feasibility penalty,10,0.16519,1,1
+Detroit,0.1,EB with feasibility penalty,1e+06,0.16519,1,1
+Detroit,0.1,screen order (random within category),,0.062802,1,1
+Detroit,0.2,EB with feasibility penalty,0,0.51865,2.7111,0.54326
+Detroit,0.2,EB with feasibility penalty,0.05,0.51776,2.5786,0.58199
+Detroit,0.2,EB with feasibility penalty,0.1,0.50799,2.4198,0.62641
+Detroit,0.2,EB with feasibility penalty,0.2,0.4849,2.1442,0.70664
+Detroit,0.2,EB with feasibility penalty,0.3,0.46625,1.8892,0.77996
+Detroit,0.2,EB with feasibility penalty,0.5,0.42096,1.5415,0.88245
+Detroit,0.2,EB with feasibility penalty,0.75,0.38277,1.3028,0.95243
+Detroit,0.2,EB with feasibility penalty,1,0.35346,1.1794,0.98795
+Detroit,0.2,EB with feasibility penalty,1.5,0.31616,1.079,0.9997
+Detroit,0.2,EB with feasibility penalty,2,0.28064,1.0269,1
+Detroit,0.2,EB with feasibility penalty,3,0.24423,1.0011,1
+Detroit,0.2,EB with feasibility penalty,5,0.24334,1,1
+Detroit,0.2,EB with feasibility penalty,10,0.24334,1,1
+Detroit,0.2,EB with feasibility penalty,1e+06,0.24334,1,1
+Detroit,0.2,screen order (random within category),,0.12647,1,1

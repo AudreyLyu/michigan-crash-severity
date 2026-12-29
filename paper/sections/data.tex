@@ -1,0 +1,38 @@
+\section{Data and Linkage}
+\label{sec:data}
+
+\begin{table}[t]
+\caption{\textbf{Datasets and linkage} (seven counties, 2016--2025).}
+\label{tab:data}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Item & Count \\
+\midrule
+Crash reports, 2016--2025 & \NCrashes \\
+\quad severe (K/A) & \NKA{} (\PctKARegion\%) \\
+\quad assigned to exactly one road segment & \NAssigned{} (\PctAssigned\%) \\
+\quad with a pavement rating from the prior year & \NPavRated{} (\PctPavRated\%) \\
+Road segments, 2022 inventory & \NSegments \\
+Pavement ratings (1 to 10), 2003--2024 & \NPavement \\
+Capacity-screen lines & \NCapacityLines \\
+\quad segments that are road-diet candidates & \NCandidates \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Sources.}
+We use four public layers published by SEMCOG (Table~\ref{tab:data}). \emph{Crash reports} give the time, place, light, weather, type of collision, people involved and injuries. The \emph{road inventory} gives the functional class of each road segment (from interstate to local street) and its legal owner; state highways are called trunklines in Michigan. \emph{Pavement ratings} describe the surface on a scale from 1 to 10. The \emph{capacity screen} gives modeled daily traffic per lane for the busier roads and grades road-diet candidates from category 1 (most spare capacity) to 5 (least). Detroit is our main scope, and the seven counties show whether a pattern is general.
+
+\paragraph{Linkage.}
+Every crash report names a route and a milepoint. We assign a crash to the segment of that route whose milepoint interval contains it. Where one segment ends and the next begins, both qualify, and we decide by the road link identifier in the report, then by the distance from the reported location. This places \PctAssigned\% of the crashes on exactly one segment. All years are linked to the same 2022 inventory, so that a road can be followed over the decade, and each crash receives the pavement rating of the \emph{previous} year, so that a repair made after the crash cannot be taken for the condition before it. The linkage yields a crash table with one row per report, which serves the severity analyses, and a segment-year table with \NSegYears{} rows, which serves the frequency analyses and keeps the segments on which no crash occurred. The reported location, which the assignment uses only for ties, confirms it: \PctWithinFifteen\% of the assigned crashes lie within 15\,m of their segment.
+
+\begin{figure}[t]
+\centering\includegraphics{figures/fig_coverage.pdf}
+\caption{\textbf{Coverage of the road attributes.} Only \CovAllDetroit\% of Detroit's crashes have all three attributes, so each attribute is studied on its own roads rather than on complete cases.}
+\Description{Horizontal bars of the share of crash reports with road jurisdiction, pavement rating, capacity screen and all three, in Detroit and in the seven counties.}
+\label{fig:coverage}
+\end{figure}
+
+\paragraph{What the data allow.}
+Three properties of the data shape the analysis. Road attributes are incomplete (Figure~\ref{fig:coverage}), so we never restrict the study to crashes with every attribute. Traffic volume is modeled rather than counted and covers \PctMilesWithVolume\% of road miles, so we use it only to compare roads that carry equal traffic, and we make no claim about the risk per driver or per trip. Severe crashes are rare, so a model that calls every crash minor would be correct more than 98\% of the time; we judge models by how well they rank severe crashes above others.

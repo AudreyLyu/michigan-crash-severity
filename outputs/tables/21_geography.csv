@@ -1,0 +1,5 @@
+ranking,detroit_mile_share,wayne_mile_share,cap10,cap10_county_strat,cap10_detroit_strat
+"EB, 5-year",0.32545,0.57165,0.31889,0.31785,0.32611
+"EB, 3-year",0.35955,0.59139,0.32714,0.32095,0.32817
+"Severity-adjusted EB, 5-year",0.62546,0.75927,0.3323,0.31166,0.32714
+P2 selected (GNN + EB 5-year),0.65896,0.79527,0.37977,0.36533,0.34469

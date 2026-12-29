@@ -1,0 +1,37 @@
+variant,kind,cap10,cap20,cat1,mean
+Blend: 0.75 x [GNN | train A2 | no last-year feature] + EB 5-year,blend,0.35429,0.54583,0.15276,0.45006
+Blend: 0.75 x [GNN | train A2 | no last-year feature] + [GBM | train A+A2 | target K/A+0.02*all | 300 trees],blend,0.34724,0.54524,0.15276,0.44624
+Blend: 0.5 x [GNN | train A2 | no last-year feature] + [GBM | train A+A2 | target K/A+0.02*all | 300 trees],blend,0.34606,0.54583,0.151,0.44595
+Blend: 0.5 x [GNN | train A2 | no last-year feature] + EB 5-year,blend,0.34959,0.5423,0.151,0.44595
+GNN | train A2 | no last-year feature,single,0.34254,0.53937,0.14982,0.44095
+Blend: 0.75 x [GBM | train A+A2 | target K/A+0.02*all | 300 trees] + EB 5-year,blend,0.35135,0.52938,0.15041,0.44036
+GBM | train A+A2 | target K/A+0.02*all | 300 trees,single,0.34665,0.53349,0.14982,0.44007
+GBM | train A2 | target K/A+0.02*all | 300 trees,single,0.35311,0.52703,0.1463,0.44007
+Blend: 0.25 x [GNN | train A2 | no last-year feature] + [GBM | train A+A2 | target K/A+0.02*all | 300 trees],blend,0.34254,0.53525,0.14924,0.4389
+GBM | train A2 | target K/A+0.1*all | 300 trees,single,0.34665,0.52644,0.14395,0.43655
+GBM | train A | target K/A+0.02*all | 300 trees,single,0.34254,0.52938,0.14982,0.43596
+GBM | train A2 | target K/A+0.1*all | 800 trees,single,0.3443,0.52761,0.15041,0.43596
+GBM | train A2 | target K/A+0.02*all | 800 trees,single,0.34841,0.5235,0.15159,0.43596
+GBM | train A+A2 | target K/A+0.02*all | 800 trees,single,0.33901,0.53114,0.151,0.43508
+GBM | train A | target K/A+0.02*all | 800 trees,single,0.33843,0.53055,0.15217,0.43449
+GBM | train A+A2 | target K/A+0*all | 300 trees,single,0.34078,0.52585,0.14747,0.43331
+GBM | train A | target K/A+0.1*all | 800 trees,single,0.34313,0.52291,0.15217,0.43302
+GBM | train A | target K/A+0.1*all | 300 trees,single,0.34136,0.52409,0.14806,0.43273
+GNN | train A,single,0.33608,0.52761,0.14865,0.43184
+GNN | train A2,single,0.33784,0.52526,0.14982,0.43155
+GNN | train A | no last-year feature,single,0.33373,0.52879,0.15041,0.43126
+Blend: 0.5 x [GBM | train A+A2 | target K/A+0.02*all | 300 trees] + EB 5-year,blend,0.34548,0.51704,0.14982,0.43126
+GBM | train A+A2 | target K/A+0.1*all | 300 trees,single,0.34313,0.51821,0.14806,0.43067
+Blend: 0.25 x [GNN | train A2 | no last-year feature] + EB 5-year,blend,0.33725,0.5235,0.14924,0.43038
+GBM | train A+A2 | target K/A+0.1*all | 800 trees,single,0.34019,0.51998,0.15217,0.43008
+GBM | train A | target K/A+0*all | 300 trees,single,0.33196,0.52291,0.14454,0.42744
+GBM | train A+A2 | target K/A+0*all | 800 trees,single,0.32844,0.52409,0.14571,0.42626
+GBM | train A2 | target K/A | no last-year feature,single,0.33549,0.51586,0.14982,0.42568
+Blend: 0.25 x [GBM | train A+A2 | target K/A+0.02*all | 300 trees] + EB 5-year,blend,0.33843,0.51234,0.14747,0.42538
+GBM | train A+A2 | target K/A | no last-year feature,single,0.32726,0.51763,0.14689,0.42244
+GBM | train A2 | target K/A+0*all | 300 trees,single,0.32432,0.5188,0.14924,0.42156
+GBM | train A | target K/A+0*all | 800 trees,single,0.31786,0.51586,0.14395,0.41686
+GBM | train A | target K/A | no last-year feature,single,0.31904,0.51351,0.14689,0.41627
+GBM | train A2 | target K/A+0*all | 800 trees,single,0.32315,0.5094,0.14924,0.41627
+"EB, 5-year history (audit)",single,0.31669,0.5047,0.1463,0.41069
+"EB, 3-year history",single,0.32197,0.49354,0.14277,0.40776

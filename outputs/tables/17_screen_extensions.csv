@@ -1,0 +1,40 @@
+analysis,scope,budget,variant,captured,lo,hi,screen,eb_within_cat1
+noise ceiling,Seven counties,0.1,true-rate oracle,0.42319,0.4031,0.44245,,
+noise ceiling,Seven counties,0.2,true-rate oracle,0.6099,0.58907,0.62709,,
+noise ceiling,Detroit,0.1,true-rate oracle,0.42695,0.3969,0.45779,,
+noise ceiling,Detroit,0.2,true-rate oracle,0.61727,0.58941,0.6446,,
+noise ceiling sensitivity,Seven counties,0.1,dispersion x0.5,0.36935,,,,
+noise ceiling sensitivity,Seven counties,0.1,dispersion x2,0.49633,,,,
+posterior predictive,Seven counties,0.1,EB K/A on simulated data,0.31591,0.29405,0.33805,,
+dominance at equal feasibility,Seven counties,0.1,main (carriageway miles),0.14826,,,0.066501,0.14826
+dominance at equal feasibility,Seven counties,0.1,centreline-mile budget,0.14414,,,0.069738,0.14414
+dominance at equal feasibility,Seven counties,0.1,"benefit target, moderate decline (47% to 19%)",0.21071,,,0.095173,0.21071
+dominance at equal feasibility,Seven counties,0.1,"benefit target, steep decline (47% to 0%)",0.30736,,,0.14233,0.30736
+dominance at equal feasibility,Detroit,0.1,main (carriageway miles),0.16519,,,0.062043,0.16519
+dominance at equal feasibility,Detroit,0.1,centreline-mile budget,0.15719,,,0.066092,0.15719
+dominance at equal feasibility,Detroit,0.1,"benefit target, moderate decline (47% to 19%)",0.21589,,,0.082775,0.21589
+dominance at equal feasibility,Detroit,0.1,"benefit target, steep decline (47% to 0%)",0.29018,,,0.11215,0.29018
+dominance at equal feasibility,Seven counties,0.1,pre-COVID hold-out,0.11975,,,0.063566,0.11975
+dominance at equal feasibility,Detroit,0.1,pre-COVID hold-out,0.14085,,,0.0575,0.14085
+Detroit share,Seven counties,,candidate miles,0.31756,,,,
+Detroit share,Seven counties,,future K/A crashes,0.42156,,,,
+Detroit share,Seven counties,,"selected miles, screen order",0.47028,,,,
+Detroit share,Seven counties,,"Detroit K/A reached, screen order",103.93,,,,
+Detroit share,Seven counties,,"Detroit share of captured K/A, screen order",0.58955,,,,
+Detroit share,Seven counties,,"selected miles, EB, all crashes",0.25854,,,,
+Detroit share,Seven counties,,"Detroit K/A reached, EB, all crashes",350,,,,
+Detroit share,Seven counties,,"Detroit share of captured K/A, EB, all crashes",0.4108,,,,
+Detroit share,Seven counties,,"selected miles, EB within category 1",0.5146,,,,
+Detroit share,Seven counties,,"Detroit K/A reached, EB within category 1",255,,,,
+Detroit share,Seven counties,,"Detroit share of captured K/A, EB within category 1",0.64394,,,,
+Detroit share,Seven counties,,Detroit future K/A crashes (count),1126,,,,
+Detroit reach ratio,Seven counties,,EB within category 1 / screen,2.4096,1.9473,3.1334,,
+Detroit reach ratio,Seven counties,,"EB, all crashes / screen",3.3072,2.3006,5.2401,,
+ML comparator,Seven counties,0.1,Poisson gradient boosting,0.32422,,,,
+ML comparator,Seven counties,0.1,"EB, same 3-year history",0.32572,,,,
+ML comparator,Seven counties,0.2,Poisson gradient boosting,0.50431,,,,
+ML comparator,Seven counties,0.2,"EB, same 3-year history",0.49832,,,,
+ML comparator,Detroit,0.1,Poisson gradient boosting,0.3135,,,,
+ML comparator,Detroit,0.1,"EB, same 3-year history",0.34725,,,,
+ML comparator,Detroit,0.2,Poisson gradient boosting,0.5222,,,,
+ML comparator,Detroit,0.2,"EB, same 3-year history",0.5222,,,,

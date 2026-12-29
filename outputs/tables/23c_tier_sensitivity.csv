@@ -1,0 +1,9 @@
+spec,scope,roc,lift,top10
+T0 location only,Seven counties,0.58412,1.4258,0.17078
+T0 location only,Detroit,0.5923,1.434,0.17902
+T0 + site history,Seven counties,0.664,2.1614,0.26501
+T0 + site history,Detroit,0.67892,2.2485,0.26756
+T1 + belt use,Seven counties,0.86233,12.689,0.60793
+T1 + belt use,Detroit,0.83209,9.7738,0.56304
+T2 without alcohol and drugs,Seven counties,0.86425,12.953,0.61246
+T2 without alcohol and drugs,Detroit,0.83496,10.064,0.56978

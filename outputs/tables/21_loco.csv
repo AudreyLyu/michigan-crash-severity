@@ -1,0 +1,15 @@
+county,budget,n_cand,ka,learned,classical,cap_learned,cap_classical,cap_eb5
+Livingston,0.1,229,44,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.13636,0.11364,0.15909
+Livingston,0.2,229,44,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.29545,0.43182,0.20455
+Macomb,0.1,2252,386,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.33938,0.29275,0.34197
+Macomb,0.2,2252,386,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.52073,0.51036,0.50518
+Monroe,0.1,303,72,0.75 GNN + EB,"Severity-adjusted EB, 5-year",0.26389,0.25,0.23611
+Monroe,0.2,303,72,0.75 GNN + EB,"Severity-adjusted EB, 5-year",0.52778,0.48611,0.5
+Oakland,0.1,2608,297,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.35354,0.25253,0.3266
+Oakland,0.2,2608,297,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.52525,0.47138,0.48822
+St. Clair,0.1,496,55,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.2,0.2,0.16364
+St. Clair,0.2,496,55,0.75 GNN + EB,Classical blend (EB all + EB K/A),0.34545,0.34545,0.4
+Washtenaw,0.1,675,121,0.75 GNN + EB,"Severity-adjusted EB, 3-year",0.33058,0.22314,0.2314
+Washtenaw,0.2,675,121,0.75 GNN + EB,"Severity-adjusted EB, 3-year",0.57851,0.52066,0.47934
+Wayne,0.1,11031,1696,0.75 GNN + EB,"EB, 3-year",0.37382,0.33726,0.33903
+Wayne,0.2,11031,1696,0.75 GNN + EB,"EB, 3-year",0.55366,0.51297,0.5171

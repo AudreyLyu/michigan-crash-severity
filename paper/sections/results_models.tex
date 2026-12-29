@@ -1,0 +1,34 @@
+\section{Predicting Crashes and Their Severity (RQ3)}
+\label{sec:prediction}
+
+\subsection{A road's own history predicts its crashes better than its attributes}
+\label{sec:models}
+
+\begin{figure*}[t]
+\centering
+\includegraphics{figures/fig_counts.pdf}
+\caption{\textbf{Road data help to predict crash counts, and a road's own history helps far more.} (a) Mean Poisson deviance of crash counts on Detroit's segments in 2024--2025, with 95\% intervals from resampled routes. (b) Reduction of the deviance when one attribute is added to road class, on the segments that have the attribute. (c) Error of the predicted number of crashes when the model is trained in one place and used in another.}
+\Description{Left: deviance falls from about 2.2 for one rate to about 1.2 for boosted trees and to 0.86 for the segment's own history. Middle: the capacity screen reduces the error by about 15 percent, the owner by about 2 percent, pavement by nothing. Right: a model trained in Detroit predicts about twice as many crashes as occur in the rest of the region.}
+\label{fig:counts}
+\end{figure*}
+
+What agencies know about a road says a good deal about how many crashes it will have. On Detroit's test years, a single rate for the whole city has a deviance of \DevConstant{} (Figure~\ref{fig:counts}a). One rate per road class lowers it to \DevClass, the regression on all attributes to \DevRegression, and boosted trees to \DevBoost. On routes that were left out of training, the trees lose this small lead over the regression (\DevUnseenBoost{} against \DevUnseenRegression). Road class carries most of the signal. Where the capacity screen covers a road, adding its traffic and category lowers the error by a further \GainCapacity\% \GainCapacityCI. Knowing the owner adds \GainOwner\% \GainOwnerCI, and the pavement rating adds nothing (\GainPavement\% \GainPavementCI; Figure~\ref{fig:counts}b).
+
+A segment's own record does better than all of these attributes together. Its shrunken average from earlier years reaches a deviance of \DevHistory, and adding the road data to it brings almost no further gain (\DevBoth). Much of what makes a road dangerous, such as its crossings and the people who use it, is missing from the public layers and visible in the crash history. The result agrees with the ranking test of Section~\ref{sec:screen}. Models also need local data. Trained in Detroit, the same model predicts \TransferOut\% too many crashes in the rest of the region, and trained outside the city it predicts \TransferIn\% too few in Detroit (Figure~\ref{fig:counts}c).
+
+\subsection{Little of severity is knowable before the crash}
+\label{sec:tiers}
+
+\begin{figure}[t]
+\includegraphics{figures/fig4_tiers.pdf}
+\caption{\textbf{Most of the skill in ranking crashes by severity arrives at notification, mainly through who is involved.} (a) Lift over the share of severe crashes, by the stage at which information becomes known (test years 2024--2025, 95\% intervals); percentages are shares of attainable skill in the seven counties. (b) Lift when one group of notification fields is added to the information available before the crash (seven counties).}
+\Description{Left: lift rises from about 2 before the crash to about 11 regionally and 9 in Detroit at notification, and to about 15 and 11 after investigation. Right: context only about 2, adding crash type about 4, adding road users about 9, all notification fields about 11.}
+\label{fig:tiers}
+\end{figure}
+
+Once a crash is reported, models rank severe crashes well. In Detroit, the model that reads the full report reaches an average precision of \APDetroit, \APRatioDetroit{} times the share of severe crashes. Ordering the inputs by time shows where this skill comes from (Figure~\ref{fig:tiers}a). With the road, the place and the time, which are known before the crash, the lift is \LiftZeroRegion{} \LiftZeroRegionCI{} in the seven counties. With the fields known at notification it rises to \LiftOneRegion{} \LiftOneRegionCI, and with those of the investigation to \LiftTwoRegion{} \LiftTwoRegionCI. The share of attainable skill is \ASFZeroRegion\% before the crash and \ASFOneRegion\% at notification (\ASFZeroDetroit\% and \ASFOneDetroit\% in Detroit). Other metrics put the share before the crash between \ASFZeroMinRegion{} and \ASFZeroMaxRegion\% and the share at notification between \ASFOneMinRegion{} and \ASFOneMaxRegion\%.
+
+The gain comes mainly from learning who was involved. Adding only the road users to the information available before the crash raises the lift to \LiftZeroPlusUsersRegion, against \LiftZeroPlusCtypeRegion{} for the type of collision (Figure~\ref{fig:tiers}b). The reason is visible in the raw data: \PedShareDet\% of Detroit's crashes that involve a pedestrian are severe, against \OtherShareDet\% of all others. Crash history, which ranks roads well, hardly helps here: added to the information available before the crash, it changes the lift from \LiftZeroRegion{} to \LiftZeroHistRegion.
+
+\paragraph{Answer to RQ3.}
+Where crashes will happen can be predicted in advance, best from a road's own history. How severe a crash will be becomes predictable mostly at notification, when it is known who is involved.

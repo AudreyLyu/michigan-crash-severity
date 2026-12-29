@@ -1,0 +1,9 @@
+scope,budget_share_of_miles,contrast,diff,boot_mean,lo,hi
+Seven counties,0.1,EB all crashes minus screen order,0.25293,0.24988,0.21977,0.28134
+Seven counties,0.2,EB all crashes minus screen order,0.36544,0.36443,0.32905,0.40023
+Seven counties,0.1,EB all crashes minus EB K/A,0.053912,0.052436,0.025308,0.083217
+Seven counties,0.2,EB all crashes minus EB K/A,0.056533,0.060399,0.031518,0.089334
+Detroit,0.1,EB all crashes minus screen order,0.29442,0.29132,0.25632,0.33663
+Detroit,0.2,EB all crashes minus screen order,0.39345,0.39679,0.34762,0.45456
+Detroit,0.1,EB all crashes minus EB K/A,0.098579,0.09373,0.054861,0.13101
+Detroit,0.2,EB all crashes minus EB K/A,0.091474,0.098288,0.054375,0.13632

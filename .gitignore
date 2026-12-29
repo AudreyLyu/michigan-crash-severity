@@ -1,0 +1,15 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+data/
+outputs/tables/*.pkl
+outputs/tables/*.npz
+paper/figures/*.png
+# LaTeX build artifacts
+paper/*.aux
+paper/*.log
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.out
+paper/main.pdf

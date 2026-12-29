@@ -1,0 +1,18 @@
+contrast,budget,setting,mean,lo,hi
+P2 selected vs EB 3-year,0.1,all candidates,5.0564,2.8166,7.1079
+P2 selected vs EB 3-year,0.2,all candidates,3.618,0.10231,6.5913
+P2 selected vs severity-adjusted EB 5-year,0.1,all candidates,4.9412,2.9747,7.0849
+P2 selected vs severity-adjusted EB 5-year,0.2,all candidates,1.4579,-0.89993,3.9326
+P1 boosting + EB vs EB 5-year (all routes),0.1,all candidates,2.8368,1.1387,4.4502
+P1 boosting + EB vs EB 5-year (all routes),0.2,all candidates,2.774,1.299,4.271
+P1 boosting + EB vs EB 5-year (locked routes),0.1,all candidates,3.4212,0.57702,6.1556
+P1 boosting + EB vs EB 5-year (locked routes),0.2,all candidates,3.7561,0.74255,6.4381
+P1 boosting + EB vs EB 3-year (all routes),0.1,all candidates,2.0743,0.46728,3.6033
+P1 boosting + EB vs EB 3-year (all routes),0.2,all candidates,3.3255,1.9833,4.6692
+P1 GNN + EB vs EB 5-year (all routes),0.1,all candidates,3.5232,1.7017,5.3477
+P1 GNN + EB vs EB 5-year (all routes),0.2,all candidates,3.4741,1.9946,4.8686
+P1 GNN vs P1 MLP (all routes),0.1,all candidates,0.87191,-0.69461,2.5256
+P1 GNN vs P1 MLP (all routes),0.2,all candidates,0.73983,-0.44579,2.0507
+"P2 selected vs EB 5-year, Detroit (locked)",0.1,all candidates,3.5267,-0.27983,7.9865
+"P2 selected vs EB 5-year, Detroit (locked)",0.2,all candidates,4.3683,0.23939,7.7282
+P2 selected vs EB 5-year (locked),0.1,within category 1,0.81028,-0.29381,1.9492

@@ -1,0 +1,129 @@
+scope,target,ranking,budget_share_of_miles,captured_share,lo,hi,candidates,candidate_miles,target_total
+Seven counties,ka_test,screen order (random within category),0.05,0.032819,,,17594,1403.3,2671
+Seven counties,ka_test,screen order (random within category),0.1,0.066584,0.053487,0.079001,17594,1403.3,2671
+Seven counties,ka_test,screen order (random within category),0.2,0.13329,0.11294,0.15793,17594,1403.3,2671
+Seven counties,ka_test,screen order (random within category),0.3,0.19946,,,17594,1403.3,2671
+Seven counties,ka_test,"screen order, lowest volume first",0.05,0.016099,,,17594,1403.3,2671
+Seven counties,ka_test,"screen order, lowest volume first",0.1,0.034444,0.026022,0.043672,17594,1403.3,2671
+Seven counties,ka_test,"screen order, lowest volume first",0.2,0.093598,0.079033,0.11116,17594,1403.3,2671
+Seven counties,ka_test,"screen order, lowest volume first",0.3,0.1681,,,17594,1403.3,2671
+Seven counties,ka_test,lane volume (busiest first),0.05,0.070011,,,17594,1403.3,2671
+Seven counties,ka_test,lane volume (busiest first),0.1,0.14077,0.11728,0.16298,17594,1403.3,2671
+Seven counties,ka_test,lane volume (busiest first),0.2,0.27069,0.23754,0.29794,17594,1403.3,2671
+Seven counties,ka_test,lane volume (busiest first),0.3,0.39648,,,17594,1403.3,2671
+Seven counties,ka_test,K/A history 2016-20,0.05,0.14339,,,17594,1403.3,2671
+Seven counties,ka_test,K/A history 2016-20,0.1,0.2282,0.20277,0.24861,17594,1403.3,2671
+Seven counties,ka_test,K/A history 2016-20,0.2,0.32443,0.29594,0.34874,17594,1403.3,2671
+Seven counties,ka_test,K/A history 2016-20,0.3,0.40952,,,17594,1403.3,2671
+Seven counties,ka_test,SPF prediction,0.05,0.14264,,,17594,1403.3,2671
+Seven counties,ka_test,SPF prediction,0.1,0.23961,0.21369,0.27307,17594,1403.3,2671
+Seven counties,ka_test,SPF prediction,0.2,0.40172,0.36834,0.43835,17594,1403.3,2671
+Seven counties,ka_test,SPF prediction,0.3,0.52827,,,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, K/A",0.05,0.16398,,,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, K/A",0.1,0.26507,0.23302,0.29761,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, K/A",0.2,0.44178,0.40551,0.47134,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, K/A",0.3,0.56009,,,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, all crashes",0.05,0.19131,,,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, all crashes",0.1,0.31898,0.2925,0.34573,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, all crashes",0.2,0.49832,0.46906,0.52363,17594,1403.3,2671
+Seven counties,ka_test,"Empirical Bayes, all crashes",0.3,0.6286,,,17594,1403.3,2671
+Seven counties,ka_test,"EB excess, all crashes",0.05,0.17933,,,17594,1403.3,2671
+Seven counties,ka_test,"EB excess, all crashes",0.1,0.29128,0.26714,0.31724,17594,1403.3,2671
+Seven counties,ka_test,"EB excess, all crashes",0.2,0.43916,0.41289,0.46443,17594,1403.3,2671
+Seven counties,ka_test,"EB excess, all crashes",0.3,0.52527,,,17594,1403.3,2671
+Seven counties,crashes_test,screen order (random within category),0.05,0.02919,,,17594,1403.3,124758
+Seven counties,crashes_test,screen order (random within category),0.1,0.058086,0.052033,0.065001,17594,1403.3,124758
+Seven counties,crashes_test,screen order (random within category),0.2,0.11663,0.10587,0.12722,17594,1403.3,124758
+Seven counties,crashes_test,screen order (random within category),0.3,0.1745,,,17594,1403.3,124758
+Seven counties,crashes_test,"screen order, lowest volume first",0.05,0.015189,,,17594,1403.3,124758
+Seven counties,crashes_test,"screen order, lowest volume first",0.1,0.036318,0.032095,0.040658,17594,1403.3,124758
+Seven counties,crashes_test,"screen order, lowest volume first",0.2,0.086227,0.078757,0.093909,17594,1403.3,124758
+Seven counties,crashes_test,"screen order, lowest volume first",0.3,0.15175,,,17594,1403.3,124758
+Seven counties,crashes_test,lane volume (busiest first),0.05,0.0795,,,17594,1403.3,124758
+Seven counties,crashes_test,lane volume (busiest first),0.1,0.15485,0.14161,0.16663,17594,1403.3,124758
+Seven counties,crashes_test,lane volume (busiest first),0.2,0.29722,0.27927,0.31309,17594,1403.3,124758
+Seven counties,crashes_test,lane volume (busiest first),0.3,0.43132,,,17594,1403.3,124758
+Seven counties,crashes_test,K/A history 2016-20,0.05,0.11413,,,17594,1403.3,124758
+Seven counties,crashes_test,K/A history 2016-20,0.1,0.19688,0.18567,0.20717,17594,1403.3,124758
+Seven counties,crashes_test,K/A history 2016-20,0.2,0.29753,0.28351,0.31133,17594,1403.3,124758
+Seven counties,crashes_test,K/A history 2016-20,0.3,0.38537,,,17594,1403.3,124758
+Seven counties,crashes_test,SPF prediction,0.05,0.090824,,,17594,1403.3,124758
+Seven counties,crashes_test,SPF prediction,0.1,0.16097,0.14763,0.18197,17594,1403.3,124758
+Seven counties,crashes_test,SPF prediction,0.2,0.29745,0.27943,0.31992,17594,1403.3,124758
+Seven counties,crashes_test,SPF prediction,0.3,0.41048,,,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, K/A",0.05,0.11134,,,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, K/A",0.1,0.19315,0.17869,0.21057,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, K/A",0.2,0.34076,0.32116,0.35725,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, K/A",0.3,0.45572,,,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, all crashes",0.05,0.2649,,,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, all crashes",0.1,0.40281,0.39069,0.41275,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, all crashes",0.2,0.58022,0.56813,0.59002,17594,1403.3,124758
+Seven counties,crashes_test,"Empirical Bayes, all crashes",0.3,0.69721,,,17594,1403.3,124758
+Seven counties,crashes_test,"EB excess, all crashes",0.05,0.25897,,,17594,1403.3,124758
+Seven counties,crashes_test,"EB excess, all crashes",0.1,0.38925,0.37842,0.39978,17594,1403.3,124758
+Seven counties,crashes_test,"EB excess, all crashes",0.2,0.54744,0.53515,0.56081,17594,1403.3,124758
+Seven counties,crashes_test,"EB excess, all crashes",0.3,0.63043,,,17594,1403.3,124758
+Detroit,ka_test,screen order (random within category),0.05,0.03004,,,6827,445.62,1126
+Detroit,ka_test,screen order (random within category),0.1,0.064161,0.046866,0.081646,6827,445.62,1126
+Detroit,ka_test,screen order (random within category),0.2,0.12441,0.10149,0.1573,6827,445.62,1126
+Detroit,ka_test,screen order (random within category),0.3,0.18857,,,6827,445.62,1126
+Detroit,ka_test,"screen order, lowest volume first",0.05,0.008881,,,6827,445.62,1126
+Detroit,ka_test,"screen order, lowest volume first",0.1,0.01865,0.011711,0.030467,6827,445.62,1126
+Detroit,ka_test,"screen order, lowest volume first",0.2,0.056838,0.03724,0.070672,6827,445.62,1126
+Detroit,ka_test,"screen order, lowest volume first",0.3,0.11674,,,6827,445.62,1126
+Detroit,ka_test,lane volume (busiest first),0.05,0.10997,,,6827,445.62,1126
+Detroit,ka_test,lane volume (busiest first),0.1,0.20249,0.15479,0.24908,6827,445.62,1126
+Detroit,ka_test,lane volume (busiest first),0.2,0.34095,0.28569,0.40756,6827,445.62,1126
+Detroit,ka_test,lane volume (busiest first),0.3,0.50178,,,6827,445.62,1126
+Detroit,ka_test,K/A history 2016-20,0.05,0.1492,,,6827,445.62,1126
+Detroit,ka_test,K/A history 2016-20,0.1,0.21847,0.18505,0.26055,6827,445.62,1126
+Detroit,ka_test,K/A history 2016-20,0.2,0.31372,0.28004,0.35093,6827,445.62,1126
+Detroit,ka_test,K/A history 2016-20,0.3,0.40028,,,6827,445.62,1126
+Detroit,ka_test,SPF prediction,0.05,0.13499,,,6827,445.62,1126
+Detroit,ka_test,SPF prediction,0.1,0.23091,0.17326,0.29292,6827,445.62,1126
+Detroit,ka_test,SPF prediction,0.2,0.40497,0.35206,0.47102,6827,445.62,1126
+Detroit,ka_test,SPF prediction,0.3,0.55417,,,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, K/A",0.05,0.15897,,,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, K/A",0.1,0.25844,0.21089,0.30766,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, K/A",0.2,0.42718,0.37158,0.47886,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, K/A",0.3,0.5595,,,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, all crashes",0.05,0.23446,,,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, all crashes",0.1,0.35702,0.32158,0.39235,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, all crashes",0.2,0.51865,0.48473,0.56436,6827,445.62,1126
+Detroit,ka_test,"Empirical Bayes, all crashes",0.3,0.6421,,,6827,445.62,1126
+Detroit,ka_test,"EB excess, all crashes",0.05,0.22114,,,6827,445.62,1126
+Detroit,ka_test,"EB excess, all crashes",0.1,0.31794,0.28327,0.35432,6827,445.62,1126
+Detroit,ka_test,"EB excess, all crashes",0.2,0.4254,0.38178,0.46439,6827,445.62,1126
+Detroit,ka_test,"EB excess, all crashes",0.3,0.49023,,,6827,445.62,1126
+Detroit,crashes_test,screen order (random within category),0.05,0.033026,,,6827,445.62,38210
+Detroit,crashes_test,screen order (random within category),0.1,0.066512,0.056913,0.077443,6827,445.62,38210
+Detroit,crashes_test,screen order (random within category),0.2,0.13363,0.11613,0.15156,6827,445.62,38210
+Detroit,crashes_test,screen order (random within category),0.3,0.19956,,,6827,445.62,38210
+Detroit,crashes_test,"screen order, lowest volume first",0.05,0.014884,,,6827,445.62,38210
+Detroit,crashes_test,"screen order, lowest volume first",0.1,0.033368,0.028548,0.041429,6827,445.62,38210
+Detroit,crashes_test,"screen order, lowest volume first",0.2,0.083421,0.071612,0.098718,6827,445.62,38210
+Detroit,crashes_test,"screen order, lowest volume first",0.3,0.14553,,,6827,445.62,38210
+Detroit,crashes_test,lane volume (busiest first),0.05,0.10073,,,6827,445.62,38210
+Detroit,crashes_test,lane volume (busiest first),0.1,0.18939,0.16146,0.21575,6827,445.62,38210
+Detroit,crashes_test,lane volume (busiest first),0.2,0.34416,0.30181,0.38103,6827,445.62,38210
+Detroit,crashes_test,lane volume (busiest first),0.3,0.48283,,,6827,445.62,38210
+Detroit,crashes_test,K/A history 2016-20,0.05,0.1319,,,6827,445.62,38210
+Detroit,crashes_test,K/A history 2016-20,0.1,0.20555,0.18264,0.22498,6827,445.62,38210
+Detroit,crashes_test,K/A history 2016-20,0.2,0.30432,0.27627,0.32664,6827,445.62,38210
+Detroit,crashes_test,K/A history 2016-20,0.3,0.39194,,,6827,445.62,38210
+Detroit,crashes_test,SPF prediction,0.05,0.091913,,,6827,445.62,38210
+Detroit,crashes_test,SPF prediction,0.1,0.19142,0.15382,0.23176,6827,445.62,38210
+Detroit,crashes_test,SPF prediction,0.2,0.36009,0.3184,0.39711,6827,445.62,38210
+Detroit,crashes_test,SPF prediction,0.3,0.49173,,,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, K/A",0.05,0.13371,,,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, K/A",0.1,0.22266,0.19742,0.2544,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, K/A",0.2,0.38854,0.34547,0.4165,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, K/A",0.3,0.50539,,,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, all crashes",0.05,0.25119,,,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, all crashes",0.1,0.38545,0.36464,0.40425,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, all crashes",0.2,0.56114,0.54245,0.5781,6827,445.62,38210
+Detroit,crashes_test,"Empirical Bayes, all crashes",0.3,0.67925,,,6827,445.62,38210
+Detroit,crashes_test,"EB excess, all crashes",0.05,0.24392,,,6827,445.62,38210
+Detroit,crashes_test,"EB excess, all crashes",0.1,0.36572,0.34498,0.38261,6827,445.62,38210
+Detroit,crashes_test,"EB excess, all crashes",0.2,0.5012,0.47799,0.52306,6827,445.62,38210
+Detroit,crashes_test,"EB excess, all crashes",0.3,0.57085,,,6827,445.62,38210

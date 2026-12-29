@@ -1,0 +1,54 @@
+\section{Matching Comparisons to Decisions}
+\label{sec:methods}
+
+\begin{figure*}[t]
+\includegraphics{figures/fig1_framework.pdf}
+\caption{\textbf{Study overview.} (A) Four public layers are linked into a crash table and a segment-year table. (B) Each question is answered with one design; the result column gives the main estimate for the seven counties unless marked Detroit. (C) The decision that each result serves. OR: odds ratio; KHB: the decomposition of Section~\ref{sec:m-night}; EB: Empirical Bayes estimate from crash history.}
+\Description{Overview diagram. Left: four data layers feed a linkage step. Middle: five rows pair a question with its method and result. Right: the use of each result.}
+\label{fig:framework}
+\end{figure*}
+
+Given crashes with their circumstances and the roads on which they occurred, we estimate one quantity per decision (Figure~\ref{fig:framework}): the effect of darkness on severity for lighting, crash rates at equal traffic and the yield of a ranking for road redesign, and the skill available at each stage for prediction. Implementation details are in Appendix~\ref{app:details}.
+
+\subsection{Decomposing the night gap}
+\label{sec:m-night}
+Night and midday crashes differ in many circumstances at once, so the raw gap in severity does not say what drives it. We fit logistic regressions of a severe outcome on the time of day, with night defined as 10 p.m.\ to 6 a.m.\ and midday (10 a.m.\ to 3 p.m.) as the reference, controlling for weekend, year and county. We then add six groups of recorded circumstances: type of collision, impairment (alcohol or drugs), lighting, road users, speed limit and surface, and hit-and-run. Comparing the night coefficient before and after adding variables is misleading in a logit model, because the scale of the coefficients changes as well~\cite{mood2010logistic}. The Karlson--Holm--Breen (KHB) method~\cite{karlson2012comparing} removes this effect and attributes a share of the gap to each group.
+
+\subsection{Isolating darkness at the same clock hour}
+\label{sec:m-dark}
+The lighting group in this decomposition still mixes darkness with lateness, since almost every night crash happens in the dark. The seasons separate the two. At 6 p.m.\ it is light in June and dark in December, while the hour stays the same. We keep the hours in which 5 to 95\% of crashes occur in darkness (\SameHours) and compute darkness from the elevation of the sun rather than from the officer's code. For crashes with and without a pedestrian separately, we estimate the odds of a severe outcome in darkness relative to daylight with effects for hour, month, year and weekend. The estimate relies on seasons not changing severity in other ways within the same hour and month. A second version relaxes this assumption by using only crashes within 21 days of a daylight-saving transition, when the light at a given hour changes overnight.
+
+\subsection{Comparing roads at equal traffic}
+\label{sec:m-roads}
+Busy roads have more crashes than quiet ones, so a comparison of road features must hold traffic fixed. For segment $i$ in a given year, we model the expected number of crashes $\mu_i$ with a negative binomial regression,
+\begin{equation}
+\log \mu_{i} = \log \ell_i + \beta_1 \log v_i + \beta_2 q_i + \beta_3 q_i \log v_i + \mathbf{x}_i^\top\boldsymbol{\gamma},
+\label{eq:spf}
+\end{equation}
+where $\ell_i$ is the length of the segment, $v_i$ its modeled daily traffic per lane (relative to 3,000 vehicles), $q_i$ marks road-diet candidates, and $\mathbf{x}_i$ holds functional class, owner, prior-year pavement, divided carriageway, county, Detroit and year. Exponentiated coefficients are ratios of crashes per mile between roads with equal traffic per lane. We fit the model to all crashes and to severe crashes.
+
+\subsection{Testing the road-diet screen as a priority list}
+\label{sec:m-rank}
+A screen is useful for safety if the roads it puts first are the roads where people are hurt later. We test this by playing the choice forward. An agency at the end of 2020 ranks the candidate segments by a score $s$ that uses only 2016--2020 data and treats segments in that order until a share $b$ of the candidate miles is spent. The \emph{capture} of the ranking is the share of the severe crashes of 2021--2025 on the treated set $S_b(s)$,
+\begin{equation}
+C_b(s) = \sum_{i \in S_b(s)} y_i \Big/ \sum_{i} y_i ,
+\label{eq:cs}
+\end{equation}
+where $y_i$ counts the later severe crashes on segment $i$. A random choice captures $b$ in expectation. The screen, which orders segments by category and leaves the order within a category open, captures $b\,\rho_1/\bar\rho$ as long as the budget stays within category 1, where $\rho_1$ is the rate of severe crashes per mile in that category and $\bar\rho$ the rate over all candidates. It therefore does worse than chance whenever its best category is safer than average.
+
+We compare the screen with rankings by traffic, by past severe crashes and by EB. The EB score combines the segment's own count $n_i$ with the count $\hat\mu_i$ that Eq.~\ref{eq:spf} expects for similar segments, $\hat y_i = w_i\hat\mu_i + (1-w_i)\,n_i$, and trusts the segment's own record more when more crashes are expected there~\cite{hauer2002estimating}. Because a road diet needs spare capacity, we also apply EB \emph{within} category 1, which keeps the agency on the roads that the screen considers most suitable.
+
+\subsection{Measuring what is knowable at each stage}
+\label{sec:m-tiers}
+A severity model is useful for a decision only if its inputs exist when the decision is made. We order the fields of the crash report by the moment at which they become known. Stage T0, \emph{before the crash}, contains the road, the place and the time. Stage T1, \emph{at notification}, adds light, weather, type of collision and the people involved. Stage T2, \emph{after the investigation}, adds recorded alcohol, drugs, speeding, distraction and seat-belt use. The same gradient-boosted trees are trained at each stage on 2016--2023 and tested on 2024--2025. We measure skill by the \emph{lift}, the area under the precision-recall curve divided by the share of severe crashes, which equals 1 for a model without skill. The share of attainable skill at stage $k$ is
+\begin{equation}
+A_k = (L_k - 1)\,/\,(L_2 - 1),
+\label{eq:asf}
+\end{equation}
+where $L_k$ is the lift at stage $k$.
+
+\subsection{Predicting crash counts from road data}
+\label{sec:m-models}
+To measure how much public road data say about future crashes, we predict the number of crashes on each Detroit segment in a year. We compare one rate for the whole city, one rate per road class, a Poisson regression on all road attributes, and gradient-boosted trees with the same inputs. Segment length enters as exposure, so every model predicts crashes per mile. Two further predictions use the past: a segment's own average, shrunk towards the regression as in the EB score, and boosted trees that see this average together with the road attributes. Settings are chosen on 2022--2023 after training on 2016--2021, and 2024--2025 is scored once, by the mean Poisson deviance. Further tests hold out whole routes and transfer the model between Detroit and the rest of the region. Coordinates and road identifiers are never used as inputs.
+
+Brackets give 95\% confidence intervals throughout, from resampling whole days for severity and whole routes for roads.

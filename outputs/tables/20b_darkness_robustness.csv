@@ -1,0 +1,21 @@
+scope,group,spec,n,ka,n_mixed,ka_mixed,n_dark,rd_pp,rd_lo,rd_hi,ka_pct_light,ka_pct_dark,term,OR,lo,hi,p
+Detroit,pedestrian,identifying sample (month x hour cells with both),1235,297,138,48,,,,,,,,,,,
+Detroit,pedestrian,"main (hour, month, year FE)",1235,297,,,538,13.99,4.2738,23.707,20.516,28.625,dark,2.1824,1.2707,3.7484,0.0046844
+Detroit,pedestrian,+ weather and surface,1235,297,,,538,13.855,4.0788,23.632,20.516,28.625,dark,2.1846,1.2586,3.792,0.0054794
+Detroit,pedestrian,hour x half-year FE,1235,297,,,538,16.427,6.109,26.746,20.516,28.625,dark,2.5216,1.4001,4.5417,0.0020635
+Detroit,non-pedestrian,identifying sample (month x hour cells with both),56163,1082,11315,195,,,,,,,,,,,
+Detroit,non-pedestrian,"main (hour, month, year FE)",56163,1082,,,18155,-0.4136,-0.81377,-0.013437,2.0996,1.5643,dark,0.79469,0.63031,1.0019,0.051943
+Detroit,non-pedestrian,+ weather and surface,56163,1082,,,18155,-0.3944,-0.79623,0.0074309,2.0996,1.5643,dark,0.80339,0.63694,1.0133,0.06457
+Detroit,non-pedestrian,hour x half-year FE,56163,1082,,,18155,-0.37974,-0.84378,0.084296,2.0996,1.5643,dark,0.81033,0.62057,1.0581,0.12235
+Detroit,pedestrian,DST windows (+/-21 days),216,56,,,126,23.964,10.916,37.012,18.889,30.952,dark,5.4216,1.8562,15.835,0.0019946
+Detroit,non-pedestrian,DST windows (+/-21 days),9397,159,,,3466,0.1799,-0.61725,0.97704,1.6186,1.8177,dark,1.1133,0.6959,1.7812,0.6543
+Seven counties,pedestrian,identifying sample (month x hour cells with both),3615,941,828,234,,,,,,,,,,,
+Seven counties,pedestrian,"main (hour, month, year FE)",3615,941,,,2004,9.9204,4.5702,15.271,19.988,30.888,dark,1.7076,1.2721,2.2923,0.00036804
+Seven counties,pedestrian,+ weather and surface,3615,941,,,2004,10.334,4.9668,15.701,19.988,30.888,dark,1.7516,1.3011,2.3581,0.00021958
+Seven counties,pedestrian,hour x half-year FE,3615,941,,,2004,9.3326,3.7752,14.89,19.988,30.888,dark,1.6569,1.2103,2.2684,0.0016276
+Seven counties,non-pedestrian,identifying sample (month x hour cells with both),322118,4586,75082,925,,,,,,,,,,,
+Seven counties,non-pedestrian,"main (hour, month, year FE)",322118,4586,,,1.0974e+05,-0.25821,-0.41154,-0.10488,1.5331,1.212,dark,0.82607,0.73488,0.92858,0.0013673
+Seven counties,non-pedestrian,+ weather and surface,322118,4586,,,1.0974e+05,-0.23962,-0.3928,-0.086447,1.5331,1.212,dark,0.83775,0.74567,0.9412,0.0028827
+Seven counties,non-pedestrian,hour x half-year FE,322118,4586,,,1.0974e+05,-0.23245,-0.40605,-0.058845,1.5331,1.212,dark,0.84239,0.73847,0.96095,0.010683
+Seven counties,pedestrian,DST windows (+/-21 days),688,175,,,457,12.703,5.0533,20.352,19.913,28.228,dark,2.1752,1.2989,3.6427,0.0031373
+Seven counties,non-pedestrian,DST windows (+/-21 days),55905,667,,,21590,-0.16659,-0.43272,0.099541,1.1482,1.2645,dark,0.86683,0.68884,1.0908,0.22297

@@ -1,0 +1,49 @@
+analysis,scope,tier,metric,estimate,lo,hi,n,temporal,random,top10,roc
+"bootstrap CI, temporal split",Seven counties,T0,roc,0.65528,0.6461,0.6645,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T0,lift,2.0954,1.9658,2.2374,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T0,top10,0.25821,0.24457,0.27061,257735,,,,
+paired split comparison (same rows),Seven counties,T0,lift,-0.14654,-0.31243,-0.037304,51441,2.1384,2.2849,,
+"bootstrap CI, temporal split",Seven counties,T1,roc,0.84718,0.84147,0.85436,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T1,lift,11.266,10.619,12.033,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T1,top10,0.56217,0.5467,0.57758,257735,,,,
+paired split comparison (same rows),Seven counties,T1,lift,0.02615,-0.35331,0.41898,51441,11.982,11.956,,
+"bootstrap CI, temporal split",Seven counties,T2,roc,0.87323,0.86706,0.88071,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T2,lift,14.625,13.849,15.491,257735,,,,
+"bootstrap CI, temporal split",Seven counties,T2,top10,0.64054,0.62415,0.65585,257735,,,,
+paired split comparison (same rows),Seven counties,T2,lift,0.24549,-0.022757,0.50768,51441,15.826,15.58,,
+"bootstrap CI, temporal split",Detroit,T0,roc,0.67655,0.65795,0.69377,47553,,,,
+"bootstrap CI, temporal split",Detroit,T0,lift,2.2228,1.9613,2.5426,47553,,,,
+"bootstrap CI, temporal split",Detroit,T0,top10,0.26372,0.23464,0.2913,47553,,,,
+paired split comparison (same rows),Detroit,T0,lift,-0.40309,-0.78494,-0.025511,9544,2.5326,2.9356,,
+"bootstrap CI, temporal split",Detroit,T1,roc,0.81466,0.80095,0.82905,47553,,,,
+"bootstrap CI, temporal split",Detroit,T1,lift,8.7199,7.7236,9.9771,47553,,,,
+"bootstrap CI, temporal split",Detroit,T1,top10,0.51684,0.48629,0.54904,47553,,,,
+paired split comparison (same rows),Detroit,T1,lift,0.21722,-0.35479,0.72162,9544,9.2604,9.0432,,
+"bootstrap CI, temporal split",Detroit,T2,roc,0.84407,0.83083,0.85871,47553,,,,
+"bootstrap CI, temporal split",Detroit,T2,lift,10.755,9.605,12.248,47553,,,,
+"bootstrap CI, temporal split",Detroit,T2,top10,0.58133,0.55373,0.61571,47553,,,,
+paired split comparison (same rows),Detroit,T2,lift,-0.045069,-0.52759,0.56896,9544,11.114,11.159,,
+T1 ablation,Seven counties,T0,lift,2.0954,,,257735,,,0.25821,0.65528
+T1 ablation,Seven counties,T1,lift,11.266,,,257735,,,0.56217,0.84718
+T1 ablation,Seven counties,"T1 minus conditions (lighting, weather, surface)",lift,11.114,,,257735,,,0.55402,0.84236
+T1 ablation,Seven counties,"T0 plus conditions (lighting, weather, surface)",lift,2.1822,,,257735,,,0.2641,0.66592
+T1 ablation,Seven counties,T1 minus crash type and intersection,lift,9.6542,,,257735,,,0.51076,0.79725
+T1 ablation,Seven counties,T0 plus crash type and intersection,lift,4.2585,,,257735,,,0.39275,0.7755
+T1 ablation,Seven counties,"T1 minus road users (pedestrian, bicycle, motorcycle, deer)",lift,4.7671,,,257735,,,0.41155,0.78894
+T1 ablation,Seven counties,"T0 plus road users (pedestrian, bicycle, motorcycle, deer)",lift,9.1009,,,257735,,,0.48471,0.77238
+T1 ablation,Seven counties,T1 minus hit-and-run and driver age,lift,10.858,,,257735,,,0.55153,0.84146
+T1 ablation,Seven counties,T0 plus hit-and-run and driver age,lift,2.2712,,,257735,,,0.27814,0.67635
+"excluding pedestrian, motorcycle and deer crashes",Seven counties,T0,lift,1.9908,,,237786,,,0.25267,0.65104
+"excluding pedestrian, motorcycle and deer crashes",Seven counties,T1,lift,6.0221,,,237786,,,0.42593,0.79238
+T1 ablation,Detroit,T0,lift,2.2228,,,47553,,,0.26372,0.67655
+T1 ablation,Detroit,T1,lift,8.7199,,,47553,,,0.51684,0.81466
+T1 ablation,Detroit,"T1 minus conditions (lighting, weather, surface)",lift,8.5455,,,47553,,,0.50722,0.81198
+T1 ablation,Detroit,"T0 plus conditions (lighting, weather, surface)",lift,2.2637,,,47553,,,0.25987,0.68451
+T1 ablation,Detroit,T1 minus crash type and intersection,lift,8.0319,,,47553,,,0.46968,0.79508
+T1 ablation,Detroit,T0 plus crash type and intersection,lift,3.8491,,,47553,,,0.39557,0.76525
+T1 ablation,Detroit,"T1 minus road users (pedestrian, bicycle, motorcycle, deer)",lift,4.2911,,,47553,,,0.40905,0.78257
+T1 ablation,Detroit,"T0 plus road users (pedestrian, bicycle, motorcycle, deer)",lift,7.1836,,,47553,,,0.44851,0.75043
+T1 ablation,Detroit,T1 minus hit-and-run and driver age,lift,8.2338,,,47553,,,0.50144,0.80271
+T1 ablation,Detroit,T0 plus hit-and-run and driver age,lift,2.4014,,,47553,,,0.27815,0.70176
+"excluding pedestrian, motorcycle and deer crashes",Detroit,T0,lift,1.961,,,46165,,,0.24531,0.65649
+"excluding pedestrian, motorcycle and deer crashes",Detroit,T1,lift,4.4039,,,46165,,,0.39678,0.76111

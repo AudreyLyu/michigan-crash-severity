@@ -1,0 +1,5 @@
+scope,model,segment_years,segments,routes,events,alpha,llf,convergence,seconds
+Seven counties,NB crashes,562390,56239,3334,855769,1.327,-8.6027e+05,newton,30.6
+Seven counties,NB ka,562390,56239,3334,14828,1.2944,-64405,two optimisers agree; max |score| 1.8e-09 (Newton step test not met),369.1
+Detroit,NB crashes,113950,11395,735,130714,1.1679,-1.5988e+05,newton,3.4
+Detroit,NB ka,113950,11395,735,3761,1.0065,-15722,newton,3.2

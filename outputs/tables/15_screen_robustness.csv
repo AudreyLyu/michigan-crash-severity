@@ -1,0 +1,165 @@
+analysis,scope,budget_unit,target,ranking,budget_share,captured_share
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,screen order (random within category),0.1,0.066206
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,screen order (random within category),0.2,0.13268
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.31898
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.49832
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.1,0.31561
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.2,0.49682
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.1,0.20329
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.2,0.32085
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.1,0.84875
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.2,1
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.30475
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.47735
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.23961
+need definition and budget unit,Seven counties,carriageway miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.38637
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.1,0.094891
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.2,0.18989
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.1,0.28653
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.2,0.45416
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.28384
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.45338
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.1,0.20132
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.2,0.30992
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.29867
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.46153
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.27796
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.43837
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.1,0.14194
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.2,0.28537
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.1,0.23279
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.2,0.38103
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.23122
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.38143
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.1,0.19806
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.2,0.27843
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.2886
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.43534
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.34148
+need definition and budget unit,Seven counties,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.52448
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,screen order (random within category),0.1,0.07035
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,screen order (random within category),0.2,0.13982
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.29652
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.47211
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.1,0.29689
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.2,0.47024
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.1,0.19581
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.2,0.31374
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.1,0.82441
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.2,1
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.28828
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.45526
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.22501
+need definition and budget unit,Seven counties,centreline miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.37252
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.1,0.10026
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.2,0.20014
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.1,0.26323
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.2,0.42643
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.26463
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.4251
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.1,0.19477
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.2,0.292
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.2788
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.44378
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.26194
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.42429
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.1,0.15115
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.2,0.30062
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.1,0.20809
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.2,0.35078
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.2112
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.35033
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.1,0.19304
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.2,0.26818
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.26311
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.42477
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.3231
+need definition and budget unit,Seven counties,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.51003
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,screen order (random within category),0.1,0.063202
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,screen order (random within category),0.2,0.12482
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.35702
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.51865
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.1,0.3508
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.2,0.51865
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.1,0.1794
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.2,0.31972
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.1,0.84281
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.2,1
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.31883
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.48668
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.25488
+need definition and budget unit,Detroit,carriageway miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.39609
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.1,0.082179
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.2,0.16579
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.1,0.32379
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.2,0.47547
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.31995
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.47653
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.1,0.18304
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.2,0.27111
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.31813
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.47419
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.28814
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.44427
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.1,0.11104
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.2,0.2246
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.1,0.27815
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.2,0.41615
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.27758
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.41868
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.1,0.18805
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.2,0.26154
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.31717
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.45702
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.33382
+need definition and budget unit,Detroit,carriageway miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.51046
+need definition and budget unit,Detroit,centreline miles,K/A crashes,screen order (random within category),0.1,0.064543
+need definition and budget unit,Detroit,centreline miles,K/A crashes,screen order (random within category),0.2,0.13021
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.31439
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.47602
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.1,0.3135
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"Empirical Bayes, all crashes, SPF without volume",0.2,0.47158
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.1,0.16252
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"K/A per vehicle-mile, 2016-20",0.2,0.29574
+need definition and budget unit,Detroit,centreline miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.1,0.79396
+need definition and budget unit,Detroit,centreline miles,K/A crashes,oracle (realised 2021-25 K/A per mile),0.2,1
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.29485
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.4476
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.21936
+need definition and budget unit,Detroit,centreline miles,K/A crashes,"EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.36501
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.1,0.086717
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)",screen order (random within category),0.2,0.1734
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.1,0.28188
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes",0.2,0.43807
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.28162
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.43536
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.1,0.16677
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","K/A per vehicle-mile, 2016-20",0.2,0.2728
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.29125
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.44322
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.2524
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, moderate decline (47% to 19%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.41097
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.1,0.11667
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)",screen order (random within category),0.2,0.231
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.1,0.23722
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes",0.2,0.38593
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.1,0.23782
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","Empirical Bayes, all crashes, SPF without volume",0.2,0.3856
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.1,0.1726
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","K/A per vehicle-mile, 2016-20",0.2,0.23884
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.1,0.2863
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, moderate decline (47% to 19%)",0.2,0.43719
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.1,0.2978
+need definition and budget unit,Detroit,centreline miles,"K/A prevented, steep decline (47% to 0%)","EB all crashes x reduction, steep decline (47% to 0%)",0.2,0.4741
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,screen order (random within category),0.1,0.063157
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,screen order (random within category),0.2,0.12666
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,K/A history,0.1,0.13655
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,K/A history,0.2,0.25735
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.30672
+pre-COVID hold-out 2016-17 -> 2018-19,Seven counties,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.48319
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,screen order (random within category),0.1,0.057793
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,screen order (random within category),0.2,0.11558
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,K/A history,0.1,0.12911
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,K/A history,0.2,0.23709
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.1,0.38498
+pre-COVID hold-out 2016-17 -> 2018-19,Detroit,carriageway miles,K/A crashes,"Empirical Bayes, all crashes",0.2,0.55869

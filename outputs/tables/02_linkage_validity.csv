@@ -1,0 +1,23 @@
+scope,stat,value
+Seven counties,assigned crashes with plausible coordinates,1.308e+06
+Seven counties,median distance to assigned segment (m),0.0019498
+Seven counties,p90 distance to assigned segment (m),0.40597
+Seven counties,share within 15 m,0.9999
+Seven counties,share within 50 m,0.99997
+Seven counties,share within 100 m,0.99998
+Seven counties,share beyond 500 m,6.8805e-06
+Seven counties,share whose nearest segment is the assigned one,0.91097
+Seven counties,share whose nearest segment is on the same route,0.94268
+Seven counties,share whose assigned segment is within 1 m of the nearest distance (tie),0.99961
+Seven counties,share whose assigned segment is at most 15 m farther than the nearest segment,0.99992
+Detroit,assigned crashes with plausible coordinates,2.3988e+05
+Detroit,median distance to assigned segment (m),0.0019759
+Detroit,p90 distance to assigned segment (m),0.40502
+Detroit,share within 15 m,0.99986
+Detroit,share within 50 m,0.99998
+Detroit,share within 100 m,0.99999
+Detroit,share beyond 500 m,0
+Detroit,share whose nearest segment is the assigned one,0.87449
+Detroit,share whose nearest segment is on the same route,0.91827
+Detroit,share whose assigned segment is within 1 m of the nearest distance (tie),0.99965
+Detroit,share whose assigned segment is at most 15 m farther than the nearest segment,0.99987

@@ -1,0 +1,37 @@
+tier,split,model,scope,recalibrated,test_n,test_ka,base_rate,ROC_AUC,PR_AUC,Brier,mean_pred,capture_top1pct,capture_top5pct,capture_top10pct
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,logistic,Seven counties,False,257735,4415,0.01713,0.60798,0.026942,0.016789,0.016478,0.024009,0.11031,0.19479
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,logistic,Detroit,False,47553,1039,0.021849,0.63512,0.036604,0.021272,0.024904,0.023099,0.10298,0.20019
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,logistic,Seven counties,True,257735,4415,0.01713,0.60798,0.026942,0.01679,0.017119,0.024009,0.11031,0.19479
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,logistic,Detroit,True,47553,1039,0.021849,0.63512,0.036604,0.021269,0.024119,0.023099,0.10298,0.20019
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,False,257735,4415,0.01713,0.65528,0.035894,0.016714,0.016474,0.04145,0.14972,0.25821
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,gradient boosting,Detroit,False,47553,1039,0.021849,0.67655,0.048567,0.021146,0.024247,0.046198,0.15207,0.26372
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,True,257735,4415,0.01713,0.65528,0.035894,0.016714,0.016947,0.04145,0.14972,0.25821
+"T0 ex-ante (road, time, calendar)",temporal 2016-23 -> 2024-25,gradient boosting,Detroit,True,47553,1039,0.021849,0.67655,0.048567,0.021144,0.023826,0.046198,0.15207,0.26372
+"T0 ex-ante (road, time, calendar)",random 80/20,logistic,Seven counties,False,264761,4387,0.01657,0.62451,0.028196,0.016231,0.016487,0.028949,0.12446,0.21587
+"T0 ex-ante (road, time, calendar)",random 80/20,logistic,Detroit,False,48526,1197,0.024667,0.62938,0.039788,0.023935,0.024187,0.021721,0.11278,0.20635
+"T0 ex-ante (road, time, calendar)",random 80/20,gradient boosting,Seven counties,False,264761,4387,0.01657,0.66833,0.037154,0.016159,0.016558,0.044222,0.16025,0.2708
+"T0 ex-ante (road, time, calendar)",random 80/20,gradient boosting,Detroit,False,48526,1197,0.024667,0.67726,0.052256,0.023784,0.024001,0.040936,0.14119,0.26316
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,logistic,Seven counties,False,257735,4415,0.01713,0.83481,0.16811,0.01533,0.016836,0.19162,0.42152,0.53567
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,logistic,Detroit,False,47553,1039,0.021849,0.80046,0.15631,0.019932,0.025134,0.14822,0.3667,0.47064
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,logistic,Seven counties,True,257735,4415,0.01713,0.83481,0.16811,0.015331,0.01712,0.19162,0.42152,0.53567
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,logistic,Detroit,True,47553,1039,0.021849,0.80046,0.15631,0.019877,0.023916,0.14822,0.3667,0.47064
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,False,257735,4415,0.01713,0.84718,0.19299,0.015076,0.016787,0.20883,0.43783,0.56217
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,gradient boosting,Detroit,False,47553,1039,0.021849,0.81466,0.19052,0.019356,0.024374,0.17998,0.38787,0.51684
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,True,257735,4415,0.01713,0.84718,0.19299,0.015075,0.017061,0.20883,0.43783,0.56217
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",temporal 2016-23 -> 2024-25,gradient boosting,Detroit,True,47553,1039,0.021849,0.81466,0.19052,0.019344,0.023596,0.17998,0.38787,0.51684
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",random 80/20,logistic,Seven counties,False,264761,4387,0.01657,0.83509,0.17041,0.014852,0.01658,0.1892,0.41919,0.5318
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",random 80/20,logistic,Detroit,False,48526,1197,0.024667,0.80646,0.17482,0.022049,0.024537,0.14286,0.36842,0.48037
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",random 80/20,gradient boosting,Seven counties,False,264761,4387,0.01657,0.8488,0.19242,0.014637,0.016613,0.20242,0.44723,0.56895
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",random 80/20,gradient boosting,Detroit,False,48526,1197,0.024667,0.82519,0.2094,0.021506,0.024431,0.16291,0.39933,0.53634
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,logistic,Seven counties,False,257735,4415,0.01713,0.86248,0.22283,0.0148,0.016824,0.21835,0.51099,0.61835
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,logistic,Detroit,False,47553,1039,0.021849,0.82664,0.20101,0.019414,0.024984,0.15977,0.43503,0.54475
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,logistic,Seven counties,True,257735,4415,0.01713,0.86248,0.22283,0.014803,0.017182,0.21835,0.51099,0.61835
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,logistic,Detroit,True,47553,1039,0.021849,0.82664,0.20101,0.019352,0.02374,0.15977,0.43503,0.54475
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,False,257735,4415,0.01713,0.87323,0.25053,0.014488,0.016863,0.23126,0.52503,0.64054
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,gradient boosting,Detroit,False,47553,1039,0.021849,0.84407,0.23498,0.018777,0.024383,0.17998,0.45813,0.58133
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,gradient boosting,Seven counties,True,257735,4415,0.01713,0.87323,0.25053,0.014488,0.017123,0.23126,0.52503,0.64054
+T2 after investigation (+ recorded behaviour),temporal 2016-23 -> 2024-25,gradient boosting,Detroit,True,47553,1039,0.021849,0.84407,0.23498,0.018766,0.023637,0.17998,0.45813,0.58133
+T2 after investigation (+ recorded behaviour),random 80/20,logistic,Seven counties,False,264761,4387,0.01657,0.86622,0.235,0.014207,0.016548,0.21814,0.52154,0.62776
+T2 after investigation (+ recorded behaviour),random 80/20,logistic,Detroit,False,48526,1197,0.024667,0.83361,0.22656,0.02133,0.024649,0.16124,0.44612,0.56307
+T2 after investigation (+ recorded behaviour),random 80/20,gradient boosting,Seven counties,False,264761,4387,0.01657,0.87788,0.25676,0.013963,0.016597,0.22977,0.5359,0.66196
+T2 after investigation (+ recorded behaviour),random 80/20,gradient boosting,Detroit,False,48526,1197,0.024667,0.853,0.26595,0.020637,0.024626,0.1863,0.45781,0.59649

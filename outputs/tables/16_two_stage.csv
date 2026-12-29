@@ -1,0 +1,9 @@
+scope,budget,rule,captured,eligible_share_of_miles
+Seven counties,0.1,"category 1 only, EB-ranked",0.14826,0.38592
+Seven counties,0.1,"categories 1-2, EB-ranked",0.21715,0.59437
+Seven counties,0.2,"category 1 only, EB-ranked",0.20329,0.38592
+Seven counties,0.2,"categories 1-2, EB-ranked",0.32048,0.59437
+Detroit,0.1,"category 1 only, EB-ranked",0.16519,0.57224
+Detroit,0.1,"categories 1-2, EB-ranked",0.25133,0.76836
+Detroit,0.2,"category 1 only, EB-ranked",0.24334,0.57224
+Detroit,0.2,"categories 1-2, EB-ranked",0.36679,0.76836

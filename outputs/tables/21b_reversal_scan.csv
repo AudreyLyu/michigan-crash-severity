@@ -1,0 +1,109 @@
+indicator,term,coef_a,p_a,coef_b,p_b,q_a,q_b,reversal,scan,OR_a,OR_b
+DEER,light_dark_unlit,0.14118,6.9425e-06,-0.096919,0.001844,1.0414e-05,0.0033193,True,"all hours, omission",1.1516,0.90763
+DEER,light_dark_lit,0.12314,3.6339e-06,0.074127,0.0050023,1.0414e-05,0.0072033,False,"all hours, omission",1.131,1.0769
+DEER,light_dawn_dusk,0.11152,0.0034668,0.0093683,0.80502,0.0034668,0.82803,False,"all hours, omission",1.118,1.0094
+PEDESTRIAN,light_dark_unlit,0.14118,6.9425e-06,0.24614,2.6258e-15,1.0414e-05,4.7265e-14,False,"all hours, omission",1.1516,1.2791
+PEDESTRIAN,light_dark_lit,0.12314,3.6339e-06,0.24205,2.4367e-20,1.0414e-05,8.7721e-19,False,"all hours, omission",1.131,1.2739
+PEDESTRIAN,light_dawn_dusk,0.11152,0.0034668,0.14752,8.2874e-05,0.0034668,0.0001989,False,"all hours, omission",1.118,1.159
+BICYCLE,light_dark_unlit,0.14118,6.9425e-06,0.11906,0.00014646,1.0414e-05,0.00032485,False,"all hours, omission",1.1516,1.1264
+BICYCLE,light_dark_lit,0.12314,3.6339e-06,0.10905,4.0392e-05,1.0414e-05,0.00011185,False,"all hours, omission",1.131,1.1152
+BICYCLE,light_dawn_dusk,0.11152,0.0034668,0.10579,0.0054038,0.0034668,0.0074822,False,"all hours, omission",1.118,1.1116
+MOTORCYCLE,light_dark_unlit,0.14118,6.9425e-06,-0.0043606,0.8892,1.0414e-05,0.8892,False,"all hours, omission",1.1516,0.99565
+MOTORCYCLE,light_dark_lit,0.12314,3.6339e-06,0.012216,0.64007,1.0414e-05,0.67772,False,"all hours, omission",1.131,1.0123
+MOTORCYCLE,light_dawn_dusk,0.11152,0.0034668,0.079008,0.032892,0.0034668,0.038198,False,"all hours, omission",1.118,1.0822
+ALCOHOL,light_dark_unlit,0.14118,6.9425e-06,0.20638,2.2752e-11,1.0414e-05,2.7302e-10,False,"all hours, omission",1.1516,1.2292
+ALCOHOL,light_dark_lit,0.12314,3.6339e-06,0.15798,1.9002e-09,1.0414e-05,1.7102e-08,False,"all hours, omission",1.131,1.1711
+ALCOHOL,light_dawn_dusk,0.11152,0.0034668,0.11435,0.0027139,0.0034668,0.0046524,False,"all hours, omission",1.118,1.1211
+DRUG,light_dark_unlit,0.14118,6.9425e-06,0.14016,6.8639e-06,1.0414e-05,2.9272e-05,False,"all hours, omission",1.1516,1.1505
+DRUG,light_dark_lit,0.12314,3.6339e-06,0.11869,7.5153e-06,1.0414e-05,2.9272e-05,False,"all hours, omission",1.131,1.126
+DRUG,light_dawn_dusk,0.11152,0.0034668,0.10394,0.0063271,0.0034668,0.0084362,False,"all hours, omission",1.118,1.1095
+HITNRUN,light_dark_unlit,0.14118,6.9425e-06,0.12818,4.0024e-05,1.0414e-05,0.00011185,False,"all hours, omission",1.1516,1.1368
+HITNRUN,light_dark_lit,0.12314,3.6339e-06,0.099928,0.0001534,1.0414e-05,0.00032485,False,"all hours, omission",1.131,1.1051
+HITNRUN,light_dawn_dusk,0.11152,0.0034668,0.089499,0.018878,0.0034668,0.022653,False,"all hours, omission",1.118,1.0936
+weekend,light_dark_unlit,0.14118,6.9425e-06,0.14035,8.1311e-06,1.0414e-05,2.9272e-05,False,"all hours, omission",1.1516,1.1507
+weekend,light_dark_lit,0.12314,3.6339e-06,0.12693,1.8709e-06,1.0414e-05,1.1225e-05,False,"all hours, omission",1.131,1.1353
+weekend,light_dawn_dusk,0.11152,0.0034668,0.11112,0.0036067,0.0034668,0.0059019,False,"all hours, omission",1.118,1.1175
+ctype_single,light_dark_unlit,0.14118,6.9425e-06,0.12894,3.8791e-05,1.0414e-05,0.00011185,False,"all hours, omission",1.1516,1.1376
+ctype_single,light_dark_lit,0.12314,3.6339e-06,0.12427,2.9505e-06,1.0414e-05,1.5174e-05,False,"all hours, omission",1.131,1.1323
+ctype_single,light_dawn_dusk,0.11152,0.0034668,0.10845,0.0044662,0.0034668,0.0066993,False,"all hours, omission",1.118,1.1145
+surf_snow_ice,light_dark_unlit,0.14118,6.9425e-06,0.062571,0.047489,1.0414e-05,0.051806,False,"all hours, omission",1.1516,1.0646
+surf_snow_ice,light_dark_lit,0.12314,3.6339e-06,0.064238,0.016932,1.0414e-05,0.02102,False,"all hours, omission",1.131,1.0663
+surf_snow_ice,light_dawn_dusk,0.11152,0.0034668,0.078633,0.039064,0.0034668,0.043947,False,"all hours, omission",1.118,1.0818
+surf_wet,light_dark_unlit,0.14118,6.9425e-06,0.11139,0.00037008,1.0414e-05,0.00074017,False,"all hours, omission",1.1516,1.1178
+surf_wet,light_dark_lit,0.12314,3.6339e-06,0.092652,0.00047739,1.0414e-05,0.00090452,False,"all hours, omission",1.131,1.0971
+surf_wet,light_dawn_dusk,0.11152,0.0034668,0.091074,0.01676,0.0034668,0.02102,False,"all hours, omission",1.118,1.0954
+spd_ge50,light_dark_unlit,0.14118,6.9425e-06,0.18519,3.434e-09,1.0414e-05,2.4725e-08,False,"all hours, omission",1.1516,1.2035
+spd_ge50,light_dark_lit,0.12314,3.6339e-06,0.10641,6.2089e-05,1.0414e-05,0.00015966,False,"all hours, omission",1.131,1.1123
+spd_ge50,light_dawn_dusk,0.11152,0.0034668,0.10992,0.0040009,0.0034668,0.0062623,False,"all hours, omission",1.118,1.1162
+DEER,light_dark_unlit,0.25582,7.1252e-06,0.028831,0.61381,2.1376e-05,0.78919,False,"same clock hour, omission",1.2915,1.0293
+DEER,light_dark_lit,-0.017464,0.72615,-0.03703,0.45837,0.72615,0.63466,False,"same clock hour, omission",0.98269,0.96365
+DEER,light_dawn_dusk,0.093744,0.073485,0.021566,0.68127,0.11023,0.79403,False,"same clock hour, omission",1.0983,1.0218
+PEDESTRIAN,light_dark_unlit,0.25582,7.1252e-06,0.39119,1.32e-12,2.1376e-05,4.752e-11,False,"same clock hour, omission",1.2915,1.4787
+PEDESTRIAN,light_dark_lit,-0.017464,0.72615,0.13455,0.0048483,0.72615,0.014545,False,"same clock hour, omission",0.98269,1.144
+PEDESTRIAN,light_dawn_dusk,0.093744,0.073485,0.11932,0.018078,0.11023,0.050064,False,"same clock hour, omission",1.0983,1.1267
+BICYCLE,light_dark_unlit,0.25582,7.1252e-06,0.25949,5.0776e-06,2.1376e-05,4.4212e-05,False,"same clock hour, omission",1.2915,1.2963
+BICYCLE,light_dark_lit,-0.017464,0.72615,-0.01161,0.81513,0.72615,0.81513,False,"same clock hour, omission",0.98269,0.98846
+BICYCLE,light_dawn_dusk,0.093744,0.073485,0.093317,0.073079,0.11023,0.1509,False,"same clock hour, omission",1.0983,1.0978
+MOTORCYCLE,light_dark_unlit,0.25582,7.1252e-06,0.17275,0.001856,2.1376e-05,0.0060741,False,"same clock hour, omission",1.2915,1.1886
+MOTORCYCLE,light_dark_lit,-0.017464,0.72615,-0.086742,0.075448,0.72615,0.1509,False,"same clock hour, omission",0.98269,0.91691
+MOTORCYCLE,light_dawn_dusk,0.093744,0.073485,0.078017,0.1241,0.11023,0.19424,False,"same clock hour, omission",1.0983,1.0811
+ALCOHOL,light_dark_unlit,0.25582,7.1252e-06,0.27613,1.1893e-06,2.1376e-05,1.4272e-05,False,"same clock hour, omission",1.2915,1.318
+ALCOHOL,light_dark_lit,-0.017464,0.72615,-0.017623,0.72224,0.72615,0.79403,False,"same clock hour, omission",0.98269,0.98253
+ALCOHOL,light_dawn_dusk,0.093744,0.073485,0.087888,0.091802,0.11023,0.16524,False,"same clock hour, omission",1.0983,1.0919
+DRUG,light_dark_unlit,0.25582,7.1252e-06,0.2454,1.4512e-05,2.1376e-05,6.5304e-05,False,"same clock hour, omission",1.2915,1.2781
+DRUG,light_dark_lit,-0.017464,0.72615,-0.018982,0.7013,0.72615,0.79403,False,"same clock hour, omission",0.98269,0.9812
+DRUG,light_dawn_dusk,0.093744,0.073485,0.084516,0.10543,0.11023,0.18074,False,"same clock hour, omission",1.0983,1.0882
+HITNRUN,light_dark_unlit,0.25582,7.1252e-06,0.25175,9.0579e-06,2.1376e-05,4.6583e-05,False,"same clock hour, omission",1.2915,1.2863
+HITNRUN,light_dark_lit,-0.017464,0.72615,-0.023224,0.6385,0.72615,0.79263,False,"same clock hour, omission",0.98269,0.97704
+HITNRUN,light_dawn_dusk,0.093744,0.073485,0.082323,0.11555,0.11023,0.18909,False,"same clock hour, omission",1.0983,1.0858
+weekend,light_dark_unlit,0.25582,7.1252e-06,0.25758,6.1406e-06,2.1376e-05,4.4212e-05,False,"same clock hour, omission",1.2915,1.2938
+weekend,light_dark_lit,-0.017464,0.72615,-0.013837,0.78141,0.72615,0.80373,False,"same clock hour, omission",0.98269,0.98626
+weekend,light_dawn_dusk,0.093744,0.073485,0.096867,0.0645,0.11023,0.1509,False,"same clock hour, omission",1.0983,1.1017
+ctype_single,light_dark_unlit,0.25582,7.1252e-06,0.25282,8.7583e-06,2.1376e-05,4.6583e-05,False,"same clock hour, omission",1.2915,1.2877
+ctype_single,light_dark_lit,-0.017464,0.72615,-0.014619,0.7692,0.72615,0.80373,False,"same clock hour, omission",0.98269,0.98549
+ctype_single,light_dawn_dusk,0.093744,0.073485,0.093086,0.075353,0.11023,0.1509,False,"same clock hour, omission",1.0983,1.0976
+surf_snow_ice,light_dark_unlit,0.25582,7.1252e-06,0.22694,7.1716e-05,2.1376e-05,0.00025818,False,"same clock hour, omission",1.2915,1.2548
+surf_snow_ice,light_dark_lit,-0.017464,0.72615,-0.017387,0.72786,0.72615,0.79403,False,"same clock hour, omission",0.98269,0.98276
+surf_snow_ice,light_dawn_dusk,0.093744,0.073485,0.089177,0.089108,0.11023,0.16524,False,"same clock hour, omission",1.0983,1.0933
+surf_wet,light_dark_unlit,0.25582,7.1252e-06,0.23191,4.2212e-05,2.1376e-05,0.00016885,False,"same clock hour, omission",1.2915,1.261
+surf_wet,light_dark_lit,-0.017464,0.72615,-0.042123,0.39677,0.72615,0.57135,False,"same clock hour, omission",0.98269,0.95875
+surf_wet,light_dawn_dusk,0.093744,0.073485,0.078205,0.13459,0.11023,0.20188,False,"same clock hour, omission",1.0983,1.0813
+spd_ge50,light_dark_unlit,0.25582,7.1252e-06,0.29122,3.0031e-07,2.1376e-05,5.4055e-06,False,"same clock hour, omission",1.2915,1.3381
+spd_ge50,light_dark_lit,-0.017464,0.72615,-0.030739,0.53668,0.72615,0.71558,False,"same clock hour, omission",0.98269,0.96973
+spd_ge50,light_dawn_dusk,0.093744,0.073485,0.094627,0.070686,0.11023,0.1509,False,"same clock hour, omission",1.0983,1.0992
+DEER,light_dark_unlit,0.098128,0.060469,0.38323,1.5921e-13,0.18141,5.7315e-12,False,"same clock hour, forward",1.1031,1.467
+DEER,light_dark_lit,0.016636,0.71406,0.013525,0.76599,0.71406,0.76631,False,"same clock hour, forward",1.0168,1.0136
+DEER,light_dawn_dusk,0.033686,0.48085,0.10444,0.028201,0.71406,0.12346,False,"same clock hour, forward",1.0343,1.1101
+PEDESTRIAN,light_dark_unlit,0.098128,0.060469,0.033198,0.53288,0.18141,0.70099,False,"same clock hour, forward",1.1031,1.0338
+PEDESTRIAN,light_dark_lit,0.016636,0.71406,-0.10069,0.032749,0.71406,0.12346,False,"same clock hour, forward",1.0168,0.90421
+PEDESTRIAN,light_dawn_dusk,0.033686,0.48085,0.015546,0.75417,0.71406,0.76631,False,"same clock hour, forward",1.0343,1.0157
+BICYCLE,light_dark_unlit,0.098128,0.060469,0.11242,0.031428,0.18141,0.12346,False,"same clock hour, forward",1.1031,1.119
+BICYCLE,light_dark_lit,0.016636,0.71406,0.02428,0.59329,0.71406,0.71194,False,"same clock hour, forward",1.0168,1.0246
+BICYCLE,light_dawn_dusk,0.033686,0.48085,0.037421,0.4352,0.71406,0.69242,False,"same clock hour, forward",1.0343,1.0381
+MOTORCYCLE,light_dark_unlit,0.098128,0.060469,0.20913,7.1374e-05,0.18141,0.0012847,False,"same clock hour, forward",1.1031,1.2326
+MOTORCYCLE,light_dark_lit,0.016636,0.71406,0.11129,0.015755,0.71406,0.12346,False,"same clock hour, forward",1.0168,1.1177
+MOTORCYCLE,light_dawn_dusk,0.033686,0.48085,0.059917,0.2195,0.71406,0.52679,False,"same clock hour, forward",1.0343,1.0617
+ALCOHOL,light_dark_unlit,0.098128,0.060469,0.11411,0.028384,0.18141,0.12346,False,"same clock hour, forward",1.1031,1.1209
+ALCOHOL,light_dark_lit,0.016636,0.71406,0.014592,0.7495,0.71406,0.76631,False,"same clock hour, forward",1.0168,1.0147
+ALCOHOL,light_dawn_dusk,0.033686,0.48085,0.052621,0.27367,0.71406,0.59947,False,"same clock hour, forward",1.0343,1.054
+DRUG,light_dark_unlit,0.098128,0.060469,0.11767,0.025007,0.18141,0.12346,False,"same clock hour, forward",1.1031,1.1249
+DRUG,light_dark_lit,0.016636,0.71406,0.026376,0.56469,0.71406,0.70099,False,"same clock hour, forward",1.0168,1.0267
+DRUG,light_dawn_dusk,0.033686,0.48085,0.051586,0.28308,0.71406,0.59947,False,"same clock hour, forward",1.0343,1.0529
+HITNRUN,light_dark_unlit,0.098128,0.060469,0.080194,0.1281,0.18141,0.32939,False,"same clock hour, forward",1.1031,1.0835
+HITNRUN,light_dark_lit,0.016636,0.71406,0.027535,0.54771,0.71406,0.70099,False,"same clock hour, forward",1.0168,1.0279
+HITNRUN,light_dawn_dusk,0.033686,0.48085,0.038357,0.42309,0.71406,0.69242,False,"same clock hour, forward",1.0343,1.0391
+weekend,light_dark_unlit,0.098128,0.060469,0.098128,0.060469,0.18141,0.16745,False,"same clock hour, forward",1.1031,1.1031
+weekend,light_dark_lit,0.016636,0.71406,0.016636,0.71406,0.71406,0.76631,False,"same clock hour, forward",1.0168,1.0168
+weekend,light_dawn_dusk,0.033686,0.48085,0.033686,0.48085,0.71406,0.69242,False,"same clock hour, forward",1.0343,1.0343
+ctype_single,light_dark_unlit,0.098128,0.060469,-0.16477,0.0024433,0.18141,0.02932,False,"same clock hour, forward",1.1031,0.84809
+ctype_single,light_dark_lit,0.016636,0.71406,0.042648,0.34554,0.71406,0.63813,False,"same clock hour, forward",1.0168,1.0436
+ctype_single,light_dawn_dusk,0.033686,0.48085,-0.044683,0.35311,0.71406,0.63813,False,"same clock hour, forward",1.0343,0.9563
+surf_snow_ice,light_dark_unlit,0.098128,0.060469,0.10414,0.045618,0.18141,0.1493,False,"same clock hour, forward",1.1031,1.1098
+surf_snow_ice,light_dark_lit,0.016636,0.71406,0.013448,0.76631,0.71406,0.76631,False,"same clock hour, forward",1.0168,1.0135
+surf_snow_ice,light_dawn_dusk,0.033686,0.48085,0.031936,0.50337,0.71406,0.69698,False,"same clock hour, forward",1.0343,1.0325
+surf_wet,light_dark_unlit,0.098128,0.060469,0.11088,0.034295,0.18141,0.12346,False,"same clock hour, forward",1.1031,1.1173
+surf_wet,light_dark_lit,0.016636,0.71406,0.033004,0.46879,0.71406,0.69242,False,"same clock hour, forward",1.0168,1.0336
+surf_wet,light_dawn_dusk,0.033686,0.48085,0.044296,0.35452,0.71406,0.63813,False,"same clock hour, forward",1.0343,1.0453
+spd_ge50,light_dark_unlit,0.098128,0.060469,0.10326,0.050937,0.18141,0.15281,False,"same clock hour, forward",1.1031,1.1088
+spd_ge50,light_dark_lit,0.016636,0.71406,0.015304,0.73603,0.71406,0.76631,False,"same clock hour, forward",1.0168,1.0154
+spd_ge50,light_dawn_dusk,0.033686,0.48085,0.034727,0.46784,0.71406,0.69242,False,"same clock hour, forward",1.0343,1.0353

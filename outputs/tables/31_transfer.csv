@@ -1,0 +1,4 @@
+transfer,observed,predicted,error_pct,deviance
+Detroit to the rest,205178,4.2536e+05,107.31,1.4658
+the rest to Detroit,46785,38471,-17.771,1.4795
+Detroit to Detroit,46785,49572,5.9577,1.1581

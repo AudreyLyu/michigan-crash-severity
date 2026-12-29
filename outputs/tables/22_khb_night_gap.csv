@@ -1,0 +1,57 @@
+scope,analysis,quantity,estimate,note,OR,lo,hi,pct_of_total
+Detroit,main,bootstrap replicates used,200,failed=0; dropped separated levels=none,,,,
+Detroit,main,total,0.95839,,2.6075,0.87277,1.0361,
+Detroit,main,direct,0.65702,,1.929,0.5511,0.77703,
+Detroit,main,Darkness (lighting code),0.20133,,,13.204,28.81,21.007
+Detroit,main,"Impairment (alcohol, drugs)",0.063618,,,5.8651,7.653,6.638
+Detroit,main,Vulnerable road users,0.031747,,,2.6177,3.9859,3.3125
+Detroit,main,Crash type,0.1246,,,11.24,15.374,13.001
+Detroit,main,"Road (speed limit, surface)",-0.029246,,,-4.033,-2.1479,-3.0516
+Detroit,main,Hit-and-run (reporting),-0.090682,,,-11.315,-8.1677,-9.4619
+Detroit,main,AME_total,2.6229,,,2.4372,2.818,
+Detroit,main,AME_direct,1.4644,,,1.2466,1.72,
+Detroit,main,explained (total - direct),0.30137,,,22.967,38.993,31.445
+Detroit,main,AME explained,1.1585,,,35.865,50.596,44.169
+Detroit,fatal only (K),dropped separated levels,,ctype_code10,,,,
+Detroit,fatal only (K),explained (total - direct),0.56258,,,,,42.154
+Detroit,fatal only (K),Darkness (lighting code),0.44165,,,,,33.093
+Detroit,fatal only (K),total,1.3346,,3.7984,,,
+Detroit,fatal only (K),AME explained,0.51378,,,,,60.825
+Detroit,excl. hit-and-run,dropped separated levels,,none,,,,
+Detroit,excl. hit-and-run,explained (total - direct),0.4116,,,,,37.285
+Detroit,excl. hit-and-run,Darkness (lighting code),0.1442,,,,,13.062
+Detroit,excl. hit-and-run,total,1.1039,,3.016,,,
+Detroit,excl. hit-and-run,AME explained,1.6935,,,,,47.357
+Detroit,excl. 2020-2021,dropped separated levels,,none,,,,
+Detroit,excl. 2020-2021,explained (total - direct),0.29958,,,,,31.972
+Detroit,excl. 2020-2021,Darkness (lighting code),0.19182,,,,,20.471
+Detroit,excl. 2020-2021,total,0.93701,,2.5523,,,
+Detroit,excl. 2020-2021,AME explained,1.1662,,,,,45.667
+Seven counties,main,bootstrap replicates used,200,failed=0; dropped separated levels=none,,,,
+Seven counties,main,total,0.85167,,2.3435,0.81354,0.89278,
+Seven counties,main,direct,0.47732,,1.6117,0.41085,0.5363,
+Seven counties,main,Darkness (lighting code),0.1165,,,8.8902,18.688,13.679
+Seven counties,main,"Impairment (alcohol, drugs)",0.14886,,,16.435,18.593,17.479
+Seven counties,main,Vulnerable road users,0.032258,,,3.4108,4.176,3.7876
+Seven counties,main,Crash type,0.18997,,,20.494,23.875,22.306
+Seven counties,main,"Road (speed limit, surface)",-0.017992,,,-3.082,-0.98432,-2.1126
+Seven counties,main,Hit-and-run (reporting),-0.095248,,,-12.118,-10.265,-11.184
+Seven counties,main,AME_total,2.1611,,,2.0704,2.2656,
+Seven counties,main,AME_direct,0.77715,,,0.66003,0.88401,
+Seven counties,main,explained (total - direct),0.37435,,,38.693,50.757,43.955
+Seven counties,main,AME explained,1.3839,,,60.197,69.047,64.039
+Seven counties,fatal only (K),dropped separated levels,,none,,,,
+Seven counties,fatal only (K),explained (total - direct),0.74881,,,,,60.596
+Seven counties,fatal only (K),Darkness (lighting code),0.42762,,,,,34.605
+Seven counties,fatal only (K),total,1.2357,,3.4409,,,
+Seven counties,fatal only (K),AME explained,0.51661,,,,,78.884
+Seven counties,excl. hit-and-run,dropped separated levels,,none,,,,
+Seven counties,excl. hit-and-run,explained (total - direct),0.53868,,,,,54.358
+Seven counties,excl. hit-and-run,Darkness (lighting code),0.099904,,,,,10.081
+Seven counties,excl. hit-and-run,total,0.99098,,2.6939,,,
+Seven counties,excl. hit-and-run,AME explained,1.8461,,,,,69.965
+Seven counties,excl. 2020-2021,dropped separated levels,,none,,,,
+Seven counties,excl. 2020-2021,explained (total - direct),0.37409,,,,,44.488
+Seven counties,excl. 2020-2021,Darkness (lighting code),0.11341,,,,,13.487
+Seven counties,excl. 2020-2021,total,0.84088,,2.3184,,,
+Seven counties,excl. 2020-2021,AME explained,1.398,,,,,65.382

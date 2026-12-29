@@ -1,0 +1,121 @@
+\section{Implementation Details}
+\label{app:details}
+
+\begin{table*}[t]
+\caption{\textbf{Road features at equal traffic per lane} (Eq.~\ref{eq:spf}; the estimates behind Figure~\ref{fig:roads}). Ratios of crashes per mile with 95\% intervals, errors clustered by route. References: segments outside Detroit, segments that are not candidates at 3,000 vehicles per lane, minor arterials, county primary roads, good pavement (8--10) and undivided roads. The last two rows are elasticities: a 1\% increase in traffic per lane goes with that percentage increase in crashes per mile.}
+\label{tab:roads-full}
+\footnotesize
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Seven counties} & \multicolumn{2}{c}{Detroit} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Feature & All crashes & Severe (K/A) & All crashes & Severe (K/A) \\
+\midrule
+\inputrows{tab_roads_rows}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{Night gap (Section~\ref{sec:m-night}).}
+The regressions use the \NValidHour{} crashes with a recorded hour and five periods of the day: night (22--5), morning (6--9), midday (10--14, the reference), afternoon (15--18) and evening (19--21). The regional model includes an indicator for deer crashes. In the KHB method each group of circumstances is replaced by its residual from a regression on the time of day and the controls, which puts the total and the direct night coefficient on one scale. Unknown codes are kept as separate levels. Errors are clustered by day, and intervals come from 200 resamples of whole days.
+
+\paragraph{Same clock hour (Section~\ref{sec:m-dark}).}
+Darkness means a solar elevation below $-6^\circ$ and daylight an elevation above $0^\circ$, computed from the reported date, minute and location. Twilight and deer crashes are excluded, and the regional models add county effects. The comparison of unlit and lit places uses the officer's lighting code with effects for hour, month, year and posted speed.
+
+\paragraph{Roads (Sections~\ref{sec:m-roads} and~\ref{sec:m-rank}).}
+Eq.~\ref{eq:spf} is fitted to \NBSegmentYears{} segment-years on \NBRoutes{} routes, with errors clustered by route. A segment carries a modeled volume if at least 80\% of its length lies within 15\,m of exactly one screen line; freeways and ramps are excluded. The ranking test covers \NCandidates{} candidate segments and \KATestCandidatesRegion{} severe crashes in 2021--2025. The EB weight is $w_i = 1/(1+\alpha\hat\mu_i)$, where $\alpha$ is the dispersion of the negative binomial model fitted to 2016--2020 totals. The screen's order is random within categories and averaged over 200 draws. The noise ceiling simulates true rates from the EB posterior. The learned rankings are selected by five-fold cross-validation over routes on 2019--2020 outcomes and refitted on 2018--2020 history.
+
+\paragraph{Prediction (Sections~\ref{sec:m-tiers} and~\ref{sec:m-models}).}
+T0 contains functional class, owner, lanes, posted speed, county, hour, weekend, month and solar elevation. T1 adds lighting, weather, surface, type of collision, intersection, pedestrian, cyclist, motorcyclist and deer involvement, hit-and-run and driver age. T2 adds recorded alcohol, drugs, speeding, distraction and unbelted occupants. The stage models use histogram gradient boosting with a learning rate of 0.05 and up to 300 iterations with early stopping. The count models are tested on \CountTestRows{} segment-years with \CountTestCrashes{} crashes. The regression penalty and the size of the trees are chosen on the tuning years; missing volumes, lanes and ratings are marked rather than dropped.
+
+\paragraph{Linkage (Section~\ref{sec:data}).}
+Of \NCrashes{} crashes, \NAssigned{} are assigned to one segment, \NNoRoute{} have no usable route or milepoint and \NOutside{} lie outside every segment. The milepoint alone decided \NOnlyCandidate{} of the assignments. Unassigned crashes remain in the severity analyses. The map service returns at most one million record identifiers per query and signals the truncation only in a response field, so the download walks through identifier ranges and verifies every count.
+
+\section{Additional Results}
+\label{app:tables}
+
+
+\begin{table}[H]
+\caption{\textbf{Crashes and severe (K/A) share by year.} Crashes with a recorded hour. The severe share rose in 2020 and 2021 while the number of crashes in the region fell in 2020. Split refers to the stage models of Section~\ref{sec:m-tiers}.}
+\label{tab:yearly}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Detroit} & \multicolumn{2}{c}{Seven counties} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+Year & Split & Crashes & \% severe & Crashes & \% severe \\
+\midrule
+\inputrows{tab_yearly_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{\textbf{Decomposition of the night gap:} share (\%) attributed to each group, with 95\% intervals. Odds scale unless noted.}
+\label{tab:khb}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Group & Detroit & Seven counties \\
+\midrule
+Darkness (lighting code) & \KHBDarkDetroit{} \KHBDarkDetroitCI & \KHBDarkRegion{} \KHBDarkRegionCI \\
+Type of collision & \KHBCtypeDetroit{} \KHBCtypeDetroitCI & \KHBCtypeRegion{} \KHBCtypeRegionCI \\
+Impairment & \KHBImpairDetroit{} \KHBImpairDetroitCI & \KHBImpairRegion{} \KHBImpairRegionCI \\
+Pedestrians, cyclists, motorcyclists & \KHBVruDetroit{} \KHBVruDetroitCI & \KHBVruRegion{} \KHBVruRegionCI \\
+Speed limit, surface & \KHBRoadDetroit{} \KHBRoadDetroitCI & \KHBRoadRegion{} \KHBRoadRegionCI \\
+Hit-and-run & \KHBHitrunDetroit{} \KHBHitrunDetroitCI & \KHBHitrunRegion{} \KHBHitrunRegionCI \\
+\midrule
+All groups & \KHBExplainedDetroit{} \KHBExplainedDetroitCI & \KHBExplainedRegion{} \KHBExplainedRegionCI \\
+All groups, probability scale & \KHBAMEExplainedDetroit{} \KHBAMEExplainedDetroitCI & \KHBAMEExplainedRegion{} \KHBAMEExplainedRegionCI \\
+All groups, without 2020--2021 & \KHBExplainedNoCovidDetroit & \KHBExplainedNoCovidRegion \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{\textbf{Darkness at the same clock hour:} odds ratio of a severe outcome, darkness against daylight, with 95\% intervals below. DST: within 21 days of a daylight-saving transition.}
+\label{tab:dark-robust}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Pedestrian} & \multicolumn{2}{c}{Other crashes} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Specification & Detroit & Region & Detroit & Region \\
+\midrule
+\inputrows{tab_dark_robust_rows}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{\textbf{Robustness of the screen test:} capture (\%) at 10\% of candidate miles, screen order / EB on all crashes.}
+\label{tab:screen-robust}
+\footnotesize
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Variant & Seven counties & Detroit \\
+\midrule
+Main result & \CapScreenTenRegion{} / \CapEBAllTenRegion & \CapScreenTenDetroit{} / \CapEBAllTenDetroit \\
+Rank on 2016--2017, score on 2018--2019 & \RobPreScreenRegion{} / \RobPreEBRegion & \RobPreScreenDetroit{} / \RobPreEBDetroit \\
+Divided roads counted once & \RobCentreScreenRegion{} / \RobCentreEBRegion & \RobCentreScreenDetroit{} / \RobCentreEBDetroit \\
+EB without modeled traffic & -- / \RobNoVolEBRegion & -- / \RobNoVolEBDetroit \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\caption{\textbf{Severity ranking by stage} on the test years 2024--2025: logistic regression against gradient-boosted trees. Lift T and R: temporal and random split. Top 10\%: share (\%) of severe crashes in the top tenth of scores. BSS: Brier skill score (\%). Pred: mean predicted share (\%) before and after recalibration; observed \BaseRateTestDetroit\% in Detroit and \BaseRateTestRegion\% in the seven counties.}
+\label{tab:tiers}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Stage & Model & ROC & Lift T & Lift R & Top 10\% & BSS & Pred \\
+\midrule
+\inputrows{tab_tiers_rows}
+\bottomrule
+\end{tabular}
+\end{table}

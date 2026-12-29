@@ -1,0 +1,27 @@
+scope,ranking,cap10,cap20,cat1
+all routes,"EB, 5-year",0.31898,0.49832,0.14826
+all routes,"EB, 3-year",0.32572,0.49832,0.14639
+all routes,"EB on K/A, 5-year",0.26507,0.44178,0.13516
+all routes,"EB on K/A, 3-year",0.26282,0.43392,0.13441
+all routes,"Severity-adjusted EB, 5-year",0.32984,0.51179,0.14714
+all routes,"Severity-adjusted EB, 3-year",0.33096,0.51179,0.14676
+all routes,Classical blend (EB all + EB K/A),0.33433,0.51179,0.152
+all routes,P1 boosting (CV choice),0.31936,0.51629,0.14564
+all routes,P1 GNN,0.34332,0.53014,0.15013
+all routes,"P1 boosting (CV choice) + EB 5-year, 50:50",0.34631,0.52565,0.15051
+all routes,"P1 GNN + EB 5-year, 50:50",0.3553,0.53501,0.152
+all routes,"P1 boosting (CV choice) + EB 3-year, 50:50",0.34631,0.53051,0.15013
+all routes,P2 selected (GNN + EB 5-year),0.36054,0.54025,0.155
+locked routes,"EB, 5-year",0.31889,0.49226,0.15273
+locked routes,"EB, 3-year",0.32714,0.49123,0.15067
+locked routes,"EB on K/A, 5-year",0.27864,0.44479,0.14448
+locked routes,"EB on K/A, 3-year",0.26109,0.4355,0.13725
+locked routes,"Severity-adjusted EB, 5-year",0.3323,0.5129,0.1517
+locked routes,"Severity-adjusted EB, 3-year",0.3323,0.51909,0.14654
+locked routes,Classical blend (EB all + EB K/A),0.34262,0.50155,0.15686
+locked routes,P1 boosting (CV choice),0.33333,0.50671,0.14551
+locked routes,P1 GNN,0.35707,0.53044,0.15273
+locked routes,"P1 boosting (CV choice) + EB 5-year, 50:50",0.35604,0.53354,0.15273
+locked routes,"P1 GNN + EB 5-year, 50:50",0.36429,0.52528,0.15893
+locked routes,"P1 boosting (CV choice) + EB 3-year, 50:50",0.36017,0.52116,0.1548
+locked routes,P2 selected (GNN + EB 5-year),0.37977,0.52941,0.15789

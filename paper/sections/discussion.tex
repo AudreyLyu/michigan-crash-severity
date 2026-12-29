@@ -1,0 +1,29 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\begin{table}[t]
+\caption{\textbf{Verdicts on the five hypotheses.} OR: odds ratio of a severe outcome; RR: ratio of severe crashes per mile at equal traffic per lane. Seven counties unless marked Detroit.}
+\label{tab:hyp}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.38\columnwidth}>{\raggedright\arraybackslash}p{0.17\columnwidth}>{\raggedright\arraybackslash}p{0.39\columnwidth}@{}}
+\toprule
+Hypothesis & Verdict & Evidence \\
+\midrule
+H1. Night crashes are more severe than midday crashes & Supported & OR \KHBTotalORRegionPt{} (Detroit \KHBTotalORDetroitPt) \\
+H2. Recorded circumstances explain only part of the gap & Supported & \KHBExplainedRegion\% explained (Detroit \KHBExplainedDetroit\%) \\
+H3. Darkness matters mainly for pedestrians and unlit roads & Supported for pedestrians & Same hour: OR \DarkPedRegionPt; unlit against lit: OR \DarkUnlitRegionPt \\
+H4. At equal traffic, crashes differ by owner, pavement and spare capacity & Partly & RR: Detroit \IRRDetroitKARegionPt, trunklines \IRRTrunklineKARegionPt, candidates \IRRCandidateKARegionPt, poor pavement \IRRPoorPavKARegionPt \\
+H5. Some road features matter more than others & Supported & Location and road class first, pavement last \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Frequency and severity follow different rules.}
+The three answers fit together. How severe a crash is depends on the moment and the people: the hour, the violence of the collision and, above all, whether someone without the protection of a car is involved. How often crashes happen depends on the place, and dangerous places tend to stay dangerous. This is why crash history works for choosing roads and fails for foreseeing severity, and why a model of one should not be read as a model of the other. Table~\ref{tab:hyp} relates the results to our original hypotheses.
+
+\paragraph{Implications for practice.}
+\emph{Lighting} should follow pedestrians, to crossings and corridors that are used on foot at night. Whether a site is recorded as lit is not enough to decide, since a Michigan field study measured very low light (below 5 lux) at 64\% or more of the pedestrian crash sites coded as lit~\cite{mdot2025crosswalk}. \emph{Enforcement} against impaired driving fits the hours after midnight, when the severe share peaks. \emph{Road diets} should be placed by crash history among the roads where the screen finds room for them, and arterials call for joint planning, because the state, the county and the city each own a part. \emph{Maintenance} can follow pavement condition, which carries little information about safety. \emph{Severity models} belong in dispatch and triage. Their predicted probabilities need local recalibration: in Detroit's test years the model expected \SevMeanPredDetroit\% of crashes to be severe and \SevBaseDetroit\% were.
+
+\paragraph{Limitations.}
+Our estimates are associations. The same-hour design removes the time of day and the season as explanations for the darkness effect, but not every difference between dark and light conditions, and the rankings show where severe crashes will happen, not how many a treatment would prevent. Traffic is modeled and available only for screened roads, and pedestrian volumes do not exist, so we cannot estimate the risk of a trip. Minor crashes are under-reported~\cite{yamamoto2008underreporting}, and officers' records of light and injury contain errors~\cite{fotios2024incorrect,farmer2003reliability}. The study covers one region and a fixed road inventory. In Detroit the severe share rose sharply in 2020 and 2021 (Table~\ref{tab:yearly}); excluding these years barely changes the explained share of the night gap (\KHBExplainedNoCovidRegion\% and \KHBExplainedNoCovidDetroit\%). The capacity screen is a planning aid, and agencies may not read its categories as safety priorities; our test applies to that reading.

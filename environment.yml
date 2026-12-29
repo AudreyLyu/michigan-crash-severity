@@ -1,0 +1,19 @@
+name: crash-severity
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - lightgbm
+  - pytorch
+  - geopandas
+  - pyogrio
+  - shapely
+  - matplotlib-base
+  - certifi
+  - pytest

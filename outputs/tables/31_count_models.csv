@@ -1,0 +1,11 @@
+test,model,setting,rows,crashes,deviance,lo,hi,predicted
+later years,constant,None,73032,46785,2.17238,1.93322,2.45751,48203.2
+later years,road class,None,73032,46785,1.38127,1.28251,1.49119,48203.2
+later years,regression,0.001,73032,46785,1.26008,1.1819,1.34445,48784.5
+later years,boosting,"(31, 0.1)",73032,46785,1.15813,1.09075,1.23171,49572.3
+later years,own history,,73032,46785,0.856361,0.824524,0.886673,46987
+later years,history + road,,73032,46785,0.854175,0.821754,0.887283,47829.6
+"unseen routes, later years",constant,None,73032,46785,2.17486,1.93486,2.46085,48204.4
+"unseen routes, later years",road class,None,73032,46785,1.39126,1.2916,1.50586,48094.8
+"unseen routes, later years",regression,0.001,73032,46785,1.27155,1.19409,1.35584,48870.9
+"unseen routes, later years",boosting,"(31, 0.1)",73032,46785,1.30938,1.22162,1.40282,52219.5

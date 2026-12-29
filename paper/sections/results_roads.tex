@@ -1,0 +1,63 @@
+\section{Road Features and Crash Frequency (RQ2)}
+\label{sec:roads}
+
+\subsection{Location and road class matter more than pavement}
+\label{sec:h4}
+
+\begin{figure}[t]
+\includegraphics{figures/fig8_roads.pdf}
+\caption{\textbf{At equal traffic per lane, location and road class matter more than pavement.} Ratios of crashes per mile from Eq.~\ref{eq:spf} for severe (K/A, blue) and all crashes (grey). References: segments outside Detroit, county primary roads, minor arterials, good pavement (8--10), undivided roads, and segments that are not road-diet candidates at 3,000 vehicles per lane.}
+\Description{Two forest plots of rate ratios on a log scale for the seven counties and for Detroit. Detroit has the largest K/A ratio, about 2.3; state trunklines and principal arterials about 1.6; road-diet candidates about 1.5; fair and poor pavement near 1.}
+\label{fig:roads}
+\end{figure}
+
+At equal traffic per lane, a segment in Detroit has \IRRDetroitKARegion{} times the severe crashes per mile of a comparable segment elsewhere in the region (Figure~\ref{fig:roads}). State trunklines have \IRRTrunklineKARegion{} times those of county primary roads, and principal arterials \IRRPrincipalArtKARegion{} times those of minor arterials. Poor pavement is not associated with more severe crashes (\IRRPoorPavKARegion). Road-diet candidates have \IRRCandidateCrashRegion{} times the crashes of other segments, but this mostly reflects their width: a road with more lanes carries more vehicles at the same traffic per lane, and the ratio falls to \IRRCandLanes{} once the number of lanes enters the model. Table~\ref{tab:roads-full} lists all estimates.
+
+\begin{figure*}[t]
+\centering
+\includegraphics{figures/fig_rates.pdf}
+\caption{\textbf{In Detroit, roads differ far more in how many crashes they have than in how severe these crashes are.} (a, b) Principal arterials by owner. (c, d) Principal arterials by capacity category, from most spare capacity (1) to least (5), and roads the screen does not consider candidates (none). (a, c) Crashes per mile and year. (b, d) Severe (K/A) share of crashes. Bars are 95\% intervals from resampled routes.}
+\Description{Four small dot plots with intervals. Crashes per mile are highest on state trunklines and rise from capacity category 1 to category 5 and further to roads that are not candidates. The severe share stays close to 3 percent in every group.}
+\label{fig:rates}
+\end{figure*}
+
+Raw rates within a road class agree with the model (Figure~\ref{fig:rates}a, b). On Detroit's principal arterials, state trunklines have \RateTrunkline{} crashes per mile and year, county roads \RateCounty{} and city streets \RateCity, while the share of severe crashes stays close to 3\% for all three owners. Over all road classes, trunklines make up \TrunkMilesPct\% of the city's road miles and carry \TrunkCrashPct\% of its crashes. Roads thus differ mainly in how often crashes happen, whereas hours of the day differ in how severe they are.
+
+Pavement remains a weak signal in every comparison. Of Detroit's crashes on poorly rated pavement (1 to 4), \PavePoor\% \PavePoorCI{} are severe, against \PaveFair\% \PaveFairCI{} on fair (5 to 7) and \PaveGood\% \PaveGoodCI{} on good pavement (8 to 10), and the rating adds little to the prediction of crash counts (Section~\ref{sec:models}).
+
+\subsection{The road-diet screen misses the severe crashes}
+\label{sec:screen}
+
+\begin{figure*}[t]
+\includegraphics{figures/fig1_screen_audit.pdf}
+\caption{\textbf{Read as a priority list, the road-diet screen reaches fewer later severe crashes than a random choice; crash history reaches several times as many.} (a, b) Capture of the severe (K/A) crashes of 2021--2025 by share of candidate miles treated, for rankings built on 2016--2020 data. Black ticks mark the noise ceiling, the capture of a ranking by the true long-run rates. (c) At a budget of 10\%, rankings $\log \hat y - \lambda c$ trade the EB estimate $\hat y$ against the capacity category $c$, from EB alone to EB within category 1.}
+\Description{Three panels. Panels a and b plot the share of future fatal or serious crashes captured against the share of candidate miles; the Empirical Bayes curve rises steeply and the screen-order curves stay below the random diagonal. Panel c shows captured share against the mean screen category of the selected miles.}
+\label{fig:audit}
+\end{figure*}
+
+\begin{table}[t]
+\caption{\textbf{Capture (\%) of the severe crashes of 2021--2025} on the top 10\% and 20\% of candidate miles, for rankings built on 2016--2020 data. Small print: 95\% intervals from resampled routes. A random choice captures 10\% and 20\%.}
+\label{tab:audit}
+\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+& \multicolumn{2}{c}{Seven counties} & \multicolumn{2}{c}{Detroit} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Ranking & 10\% & 20\% & 10\% & 20\% \\
+\midrule
+\inputrows{tab_audit_short}
+\bottomrule
+\end{tabular}
+\end{table}
+
+The screen's order puts the safest candidates first. In 2016--2020, category 1 had \KARateTrainBestCategory{} severe crashes per 100 mile-years and category 5 had \KARateTrainLeastCategory, because spare capacity means little traffic. An agency that had treated the first tenth of the \NCandidateMiles{} candidate miles would have reached \CapScreenTenRegion\% \CapScreenTenRegionCI{} of the severe crashes of the next five years, below the 10\% of a random choice (Figure~\ref{fig:audit}, Table~\ref{tab:audit}). EB reaches \CapEBAllTenRegion\% \CapEBAllTenRegionCI{} on the same number of miles, and the pattern in Detroit is the same (\CapScreenTenDetroit\% against \CapEBAllTenDetroit\%). An EB score based on all crashes outperforms one based on severe crashes alone by \DiffEBKATenRegionPt{} points, since severe crashes are too rare on a single segment to give a stable ranking.
+
+Feasibility accounts for only part of this difference. Restricted to category 1, where the screen sees the most room for a road diet, EB reaches \TwoStageCatOneRegion\%, \TwoStageRatioRegion{} times the screen's own order on equally suitable roads. Detroit would gain most, as it has \DetroitShareMiles\% of the candidate miles and \DetroitShareKA\% of the later severe crashes on them. The conclusion holds with pre-pandemic data only and with other ways of counting miles (Appendix~\ref{app:tables}). The screen does what it was built for, which is to show where a road diet fits. It does not show where one is needed.
+
+\subsection{Learned rankings add little to crash history}
+\label{sec:learn}
+We also trained gradient-boosted trees~\cite{ke2017lightgbm}, a graph neural network on the road network~\cite{hamilton2017inductive} and a multilayer perceptron on \NLearnFeatures{} features that include crash history. Boosting, the model selected on data up to 2020, led EB by \CVLeadGBM{} points in cross-validation and by none on 2021--2025 (\TestDiffGBMKA{} \TestDiffGBMKACI). Averaging its ranking with EB gains \ExBoostEBDiffNoSign{} points \ExBoostEBDiffCI, and averaging that of the graph network gains \ExGNNEBDiffNoSign{} \ExGNNEBDiffCI. Even when the model may be selected with outcomes of 2021--2025 on other routes, the average gain is \SplitEBFiveTenNoSign{} points, against the \DiffEBScreenTenRegionPt{} points gained by replacing the screen's order with crash history.
+
+\paragraph{Answer to RQ2.}
+Location and road class go with more crashes, and pavement does not. At equal traffic, severe crashes concentrate on Detroit's roads, state trunklines and principal arterials. Roads with spare capacity are the quiet ones, so road-diet sites should be chosen among them by crash history.

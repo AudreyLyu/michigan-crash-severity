@@ -1,0 +1,7 @@
+scope,model,crashes,ka,pseudo_r2,convergence,dropped_separated
+Seven counties,"K/A logit, road context only",855406,14817,0.014426,newton,none
+Seven counties,"K/A logit, no posted speed",855406,14817,0.23745,newton,none
+Seven counties,"K/A logit, + posted speed",855406,14817,0.24154,newton,none
+Detroit,"K/A logit, road context only",130440,3751,0.0058884,newton,none
+Detroit,"K/A logit, no posted speed",130440,3751,0.20609,newton,DEER
+Detroit,"K/A logit, + posted speed",130440,3751,0.20739,newton,DEER

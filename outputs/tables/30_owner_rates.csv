@@ -1,0 +1,16 @@
+road_class,owner,segments,miles,crashes,ka,per_mile_year,lo,hi,ka_share,ka_lo,ka_hi
+major collector,city major,3462,246.55,19569,421,7.9371,7.2082,8.7025,2.1514,1.93,2.3788
+major collector,city minor,157,11.222,832,10,7.4142,4.3553,11.935,1.2019,0.3626,1.8683
+major collector,county primary,3,1.2634,23,0,1.8205,1.8205,1.8205,0,0,0
+major collector,other,14,0.81123,80,2,9.8616,5.3813,13.361,2.5,0,4.801
+major collector,state trunkline,104,10.003,1090,20,10.897,5.7016,21.053,1.8349,1.1814,2.5241
+minor arterial,city major,3318,216.84,29924,870,13.8,12.372,15.334,2.9074,2.6173,3.1838
+minor arterial,city minor,4,0.14455,6,0,4.1508,3.6846,4.2586,0,0,0
+minor arterial,county primary,985,64.579,9594,306,14.856,11.621,18.463,3.1895,2.8718,3.4857
+minor arterial,other,9,0.97631,83,0,8.5014,7.0978,14.383,0,0,0
+minor arterial,state trunkline,19,1.1318,165,3,14.578,4.3349,33.702,1.8182,0,3.2258
+principal arterial,city major,2043,128.75,29673,836,23.048,19.229,26.81,2.8174,2.4877,3.0956
+principal arterial,city minor,5,0.14648,13,0,8.8749,5.5066,27.726,0,0,0
+principal arterial,county primary,837,52.93,16794,481,31.729,17.888,39.057,2.8641,2.3945,3.0718
+principal arterial,other,28,3.3195,45,2,1.3556,0.53765,2.993,4.4444,0,11.775
+principal arterial,state trunkline,1627,87.899,31035,974,35.308,28.477,42.275,3.1384,2.4534,3.702

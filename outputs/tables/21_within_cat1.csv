@@ -1,0 +1,8 @@
+item,value,lo,hi
+"noise ceiling within category 1 (locked, 10%)",0.17274,0.14886,0.19624
+selected for within-category-1 capture on dev routes: Blend: 0.75 x [GNN | train A2 | no last-year feature] + EB 5-year,0.15276,,
+"that selection, locked routes",0.15789,,
+"EB 5-year within category 1, locked routes",0.15273,,
+"EB 5-year within category 1, dev routes",0.1463,,
+"within-category-1 selection minus EB 5-year, locked (points)",0.8233,-0.30118,2.1084
+"K/A crashes in category 1, locked routes",238,,

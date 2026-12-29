@@ -1,0 +1,715 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{49}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter two
+%%% do not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+
+\bibitem[Ali et~al\mbox{.}(2024)]%
+        {ali2024advances}
+\bibfield{author}{\bibinfo{person}{Yasir Ali}, \bibinfo{person}{Fizza Hussain},
+  {and} \bibinfo{person}{Md~Mazharul Haque}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Advances, Challenges, and Future Research Needs in
+  Machine Learning-Based Crash Prediction Models: A Systematic Review}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{194} (\bibinfo{year}{2024}), \bibinfo{pages}{107378}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2023.107378}{doi:\nolinkurl{10.1016/j.aap.2023.107378}}
+
+
+\bibitem[{American Association of State Highway and Transportation
+  Officials}(2010)]%
+        {aashto2010highway}
+\bibfield{author}{\bibinfo{person}{{American Association of State Highway and
+  Transportation Officials}}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Highway Safety Manual}
+  (\bibinfo{edition}{1st} ed.)}.
+\newblock \bibinfo{publisher}{AASHTO}, \bibinfo{address}{Washington, DC}.
+\newblock
+\urldef\tempurl%
+\url{https://www.highwaysafetymanual.org/Pages/About.aspx}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Amir~Modabber et~al\mbox{.}(2026)]%
+        {amirmodabber2026expanding}
+\bibfield{author}{\bibinfo{person}{Negar Amir~Modabber},
+  \bibinfo{person}{Ruijie Bian}, {and} \bibinfo{person}{Tara Tolford}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Expanding Feasibility and Opportunity Measures with
+  Emerging Datasets for Statewide Road Diet Screening in {Louisiana}}.
+\newblock \bibinfo{journal}{\emph{Urban Informatics}} \bibinfo{volume}{5},
+  \bibinfo{number}{1} (\bibinfo{year}{2026}), \bibinfo{pages}{28}.
+\newblock
+\href{https://doi.org/10.1007/s44212-026-00117-y}{doi:\nolinkurl{10.1007/s44212-026-00117-y}}
+
+
+\bibitem[Cheng and Washington(2005)]%
+        {cheng2005experimental}
+\bibfield{author}{\bibinfo{person}{Wen Cheng} {and} \bibinfo{person}{Simon~P.
+  Washington}.} \bibinfo{year}{2005}\natexlab{}.
+\newblock \showarticletitle{Experimental Evaluation of Hotspot Identification
+  Methods}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{37}, \bibinfo{number}{5} (\bibinfo{year}{2005}),
+  \bibinfo{pages}{870--881}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2005.04.015}{doi:\nolinkurl{10.1016/j.aap.2005.04.015}}
+
+
+\bibitem[Cheng and Washington(2008)]%
+        {cheng2008new}
+\bibfield{author}{\bibinfo{person}{Wen Cheng} {and} \bibinfo{person}{Simon~P.
+  Washington}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{New Criteria for Evaluating Methods of Identifying
+  Hot Spots}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Record: Journal of
+  the Transportation Research Board}}  \bibinfo{volume}{2083}
+  (\bibinfo{year}{2008}), \bibinfo{pages}{76--85}.
+\newblock
+\href{https://doi.org/10.3141/2083-09}{doi:\nolinkurl{10.3141/2083-09}}
+
+
+\bibitem[Farmer(2003)]%
+        {farmer2003reliability}
+\bibfield{author}{\bibinfo{person}{Charles~M. Farmer}.}
+  \bibinfo{year}{2003}\natexlab{}.
+\newblock \showarticletitle{Reliability of Police-Reported Information for
+  Determining Crash and Injury Severity}.
+\newblock \bibinfo{journal}{\emph{Traffic Injury Prevention}}
+  \bibinfo{volume}{4}, \bibinfo{number}{1} (\bibinfo{year}{2003}),
+  \bibinfo{pages}{38--44}.
+\newblock
+\href{https://doi.org/10.1080/15389580309855}{doi:\nolinkurl{10.1080/15389580309855}}
+
+
+\bibitem[{Federal Highway Administration}(2010)]%
+        {fhwa2010evaluation}
+\bibfield{author}{\bibinfo{person}{{Federal Highway Administration}}.}
+  \bibinfo{year}{2010}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Evaluation of Lane Reduction ``Road Diet''
+  Measures on Crashes}}.
+\newblock \bibinfo{type}{HSIS Summary Report} FHWA-HRT-10-053.
+  \bibinfo{institution}{U.S. Department of Transportation, Federal Highway
+  Administration, Office of Research, Development, and Technology}.
+\newblock
+\urldef\tempurl%
+\url{https://rosap.ntl.bts.gov/view/dot/41667}
+\showURL{%
+\tempurl}
+
+
+\bibitem[{Federal Highway Administration}(2014)]%
+        {fhwa2014road}
+\bibfield{author}{\bibinfo{person}{{Federal Highway Administration}}.}
+  \bibinfo{year}{2014}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Road Diet Informational Guide}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport} FHWA-SA-14-028.
+  \bibinfo{institution}{U.S. Department of Transportation, Federal Highway
+  Administration, Office of Safety}.
+\newblock
+\urldef\tempurl%
+\url{https://highways.dot.gov/safety/other/road-diets/road-diet-informational-guide/1-introduction}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Ferenchak et~al\mbox{.}(2022)]%
+        {ferenchak2022shedding}
+\bibfield{author}{\bibinfo{person}{Nicholas~N. Ferenchak},
+  \bibinfo{person}{Risa~E. Gutierrez}, {and} \bibinfo{person}{Patrick~A.
+  Singleton}.} \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Shedding Light on the Pedestrian Safety Crisis: An
+  Analysis across the Injury Severity Spectrum by Lighting Condition}.
+\newblock \bibinfo{journal}{\emph{Traffic Injury Prevention}}
+  \bibinfo{volume}{23}, \bibinfo{number}{7} (\bibinfo{year}{2022}),
+  \bibinfo{pages}{434--439}.
+\newblock
+\href{https://doi.org/10.1080/15389588.2022.2100362}{doi:\nolinkurl{10.1080/15389588.2022.2100362}}
+
+
+\bibitem[Fotios and Robbins(2024)]%
+        {fotios2024incorrect}
+\bibfield{author}{\bibinfo{person}{S. Fotios} {and} \bibinfo{person}{C.~J.
+  Robbins}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Incorrect Categorisation of Ambient Light Level at
+  the Time of a Road Traffic Collision}.
+\newblock \bibinfo{journal}{\emph{Lighting Research \& Technology}}
+  \bibinfo{volume}{56}, \bibinfo{number}{1} (\bibinfo{year}{2024}),
+  \bibinfo{pages}{87--101}.
+\newblock
+\href{https://doi.org/10.1177/14771535211069028}{doi:\nolinkurl{10.1177/14771535211069028}}
+
+
+\bibitem[Haikonen and Summala(2001)]%
+        {haikonen2001deer}
+\bibfield{author}{\bibinfo{person}{Hannu Haikonen} {and}
+  \bibinfo{person}{Heikki Summala}.} \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Deer-Vehicle Crashes: Extensive Peak at 1 Hour
+  after Sunset}.
+\newblock \bibinfo{journal}{\emph{American Journal of Preventive Medicine}}
+  \bibinfo{volume}{21}, \bibinfo{number}{3} (\bibinfo{year}{2001}),
+  \bibinfo{pages}{209--213}.
+\newblock
+\href{https://doi.org/10.1016/S0749-3797(01)00352-X}{doi:\nolinkurl{10.1016/S0749-3797(01)00352-X}}
+
+
+\bibitem[Hallmark et~al\mbox{.}(2018)]%
+        {hallmark2018destination}
+\bibfield{author}{\bibinfo{person}{Shauna~L. Hallmark}, \bibinfo{person}{Amrita
+  Goswamy}, \bibinfo{person}{Theresa Litteral}, {and} \bibinfo{person}{Michael
+  Pawlovich}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Safety Evaluation of Destination Lighting
+  at Stop-Controlled Cross Intersections}}.
+\newblock \bibinfo{type}{Tech Brief} SPR RB13-014.
+  \bibinfo{institution}{Institute for Transportation, Iowa State University},
+  \bibinfo{address}{Ames, IA}.
+\newblock
+\urldef\tempurl%
+\url{https://www.intrans.iastate.edu/wp-content/uploads/2018/02/destination_lighting_at_stop_controlled_intersects_tb-2.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Hamilton et~al\mbox{.}(2017)]%
+        {hamilton2017inductive}
+\bibfield{author}{\bibinfo{person}{William~L. Hamilton}, \bibinfo{person}{Rex
+  Ying}, {and} \bibinfo{person}{Jure Leskovec}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{Inductive Representation Learning on Large Graphs}.
+  In \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems 30}}. \bibinfo{pages}{1024--1034}.
+\newblock
+
+
+\bibitem[Harkey et~al\mbox{.}(2008)]%
+        {harkey2008accident}
+\bibfield{author}{\bibinfo{person}{David~L. Harkey} {et~al\mbox{.}}}
+  \bibinfo{year}{2008}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Accident Modification Factors for Traffic
+  Engineering and {ITS} Improvements}}.
+\newblock \bibinfo{type}{NCHRP Report} 617.
+  \bibinfo{institution}{Transportation Research Board},
+  \bibinfo{address}{Washington, DC}.
+\newblock
+\href{https://doi.org/10.17226/13899}{doi:\nolinkurl{10.17226/13899}}
+
+
+\bibitem[Hauer et~al\mbox{.}(2002)]%
+        {hauer2002estimating}
+\bibfield{author}{\bibinfo{person}{Ezra Hauer}, \bibinfo{person}{Douglas~W.
+  Harwood}, \bibinfo{person}{Forrest~M. Council}, {and}
+  \bibinfo{person}{Michael~S. Griffith}.} \bibinfo{year}{2002}\natexlab{}.
+\newblock \showarticletitle{Estimating Safety by the Empirical {Bayes} Method:
+  A Tutorial}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Record: Journal of
+  the Transportation Research Board}} \bibinfo{volume}{1784},
+  \bibinfo{number}{1} (\bibinfo{year}{2002}), \bibinfo{pages}{126--131}.
+\newblock
+\href{https://doi.org/10.3141/1784-16}{doi:\nolinkurl{10.3141/1784-16}}
+
+
+\bibitem[{Iowa Department of Transportation}(2017)]%
+        {iowadot2017statewide}
+\bibfield{author}{\bibinfo{person}{{Iowa Department of Transportation}}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Statewide Screening for Potential Lane
+  Reconfiguration}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport}. \bibinfo{institution}{Iowa
+  Department of Transportation, Office of Systems Planning and Office of
+  Traffic and Safety}, \bibinfo{address}{Ames, IA}.
+\newblock
+\urldef\tempurl%
+\url{https://iowadot.gov/media/3165/download}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Jeong et~al\mbox{.}(2018)]%
+        {jeong2018classification}
+\bibfield{author}{\bibinfo{person}{Heejin Jeong}, \bibinfo{person}{Youngchan
+  Jang}, \bibinfo{person}{Patrick~J. Bowman}, {and} \bibinfo{person}{Neda
+  Masoud}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Classification of Motor Vehicle Crash Injury
+  Severity: A Hybrid Approach for Imbalanced Data}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{120} (\bibinfo{year}{2018}), \bibinfo{pages}{250--261}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2018.08.025}{doi:\nolinkurl{10.1016/j.aap.2018.08.025}}
+
+
+\bibitem[Johansson et~al\mbox{.}(2009)]%
+        {johansson2009new}
+\bibfield{author}{\bibinfo{person}{{\"O}sten Johansson},
+  \bibinfo{person}{Per~Ole Wanvik}, {and} \bibinfo{person}{Rune Elvik}.}
+  \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{A New Method for Assessing the Risk of Accident
+  Associated with Darkness}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{41}, \bibinfo{number}{4} (\bibinfo{year}{2009}),
+  \bibinfo{pages}{809--815}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2009.04.003}{doi:\nolinkurl{10.1016/j.aap.2009.04.003}}
+
+
+\bibitem[Kapoor and Narayanan(2023)]%
+        {kapoor2023leakage}
+\bibfield{author}{\bibinfo{person}{Sayash Kapoor} {and} \bibinfo{person}{Arvind
+  Narayanan}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Leakage and the Reproducibility Crisis in
+  Machine-Learning-Based Science}.
+\newblock \bibinfo{journal}{\emph{Patterns}} \bibinfo{volume}{4},
+  \bibinfo{number}{9} (\bibinfo{year}{2023}), \bibinfo{pages}{100804}.
+\newblock
+\href{https://doi.org/10.1016/j.patter.2023.100804}{doi:\nolinkurl{10.1016/j.patter.2023.100804}}
+
+
+\bibitem[Karlson et~al\mbox{.}(2012)]%
+        {karlson2012comparing}
+\bibfield{author}{\bibinfo{person}{Kristian~Bernt Karlson},
+  \bibinfo{person}{Anders Holm}, {and} \bibinfo{person}{Richard Breen}.}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Comparing Regression Coefficients Between
+  Same-sample Nested Models Using Logit and Probit: A New Method}.
+\newblock \bibinfo{journal}{\emph{Sociological Methodology}}
+  \bibinfo{volume}{42}, \bibinfo{number}{1} (\bibinfo{year}{2012}),
+  \bibinfo{pages}{286--313}.
+\newblock
+\href{https://doi.org/10.1177/0081175012444861}{doi:\nolinkurl{10.1177/0081175012444861}}
+
+
+\bibitem[Kaufman et~al\mbox{.}(2012)]%
+        {kaufman2012leakage}
+\bibfield{author}{\bibinfo{person}{Shachar Kaufman}, \bibinfo{person}{Saharon
+  Rosset}, \bibinfo{person}{Claudia Perlich}, {and} \bibinfo{person}{Ori
+  Stitelman}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Leakage in Data Mining: Formulation, Detection, and
+  Avoidance}.
+\newblock \bibinfo{journal}{\emph{ACM Transactions on Knowledge Discovery from
+  Data}} \bibinfo{volume}{6}, \bibinfo{number}{4} (\bibinfo{year}{2012}),
+  \bibinfo{pages}{1--21}.
+\newblock
+\href{https://doi.org/10.1145/2382577.2382579}{doi:\nolinkurl{10.1145/2382577.2382579}}
+
+
+\bibitem[Ke et~al\mbox{.}(2017)]%
+        {ke2017lightgbm}
+\bibfield{author}{\bibinfo{person}{Guolin Ke}, \bibinfo{person}{Qi Meng},
+  \bibinfo{person}{Thomas Finley}, \bibinfo{person}{Taifeng Wang},
+  \bibinfo{person}{Wei Chen}, \bibinfo{person}{Weidong Ma},
+  \bibinfo{person}{Qiwei Ye}, {and} \bibinfo{person}{Tie-Yan Liu}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{{LightGBM}: A Highly Efficient Gradient Boosting
+  Decision Tree}. In \bibinfo{booktitle}{\emph{Advances in Neural Information
+  Processing Systems 30}}. \bibinfo{pages}{3146--3154}.
+\newblock
+
+
+\bibitem[Keall et~al\mbox{.}(2005)]%
+        {keall2005contribution}
+\bibfield{author}{\bibinfo{person}{Michael~D. Keall},
+  \bibinfo{person}{William~J. Frith}, {and} \bibinfo{person}{Tui~L.
+  Patterson}.} \bibinfo{year}{2005}\natexlab{}.
+\newblock \showarticletitle{The Contribution of Alcohol to Night Time Crash
+  Risk and Other Risks of Night Driving}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{37}, \bibinfo{number}{5} (\bibinfo{year}{2005}),
+  \bibinfo{pages}{816--824}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2005.03.021}{doi:\nolinkurl{10.1016/j.aap.2005.03.021}}
+
+
+\bibitem[Kim et~al\mbox{.}(2010)]%
+        {kim2010note}
+\bibfield{author}{\bibinfo{person}{Joon-Ki Kim}, \bibinfo{person}{Gudmundur~F.
+  Ulfarsson}, \bibinfo{person}{Venkataraman~N. Shankar}, {and}
+  \bibinfo{person}{Fred~L. Mannering}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{A Note on Modeling Pedestrian-Injury Severity in
+  Motor-Vehicle Crashes with the Mixed Logit Model}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{42}, \bibinfo{number}{6} (\bibinfo{year}{2010}),
+  \bibinfo{pages}{1751--1758}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2010.04.016}{doi:\nolinkurl{10.1016/j.aap.2010.04.016}}
+
+
+\bibitem[Lord and Mannering(2010)]%
+        {lord2010statistical}
+\bibfield{author}{\bibinfo{person}{Dominique Lord} {and} \bibinfo{person}{Fred
+  Mannering}.} \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{The Statistical Analysis of Crash-Frequency Data: A
+  Review and Assessment of Methodological Alternatives}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Part A: Policy and
+  Practice}} \bibinfo{volume}{44}, \bibinfo{number}{5} (\bibinfo{year}{2010}),
+  \bibinfo{pages}{291--305}.
+\newblock
+\href{https://doi.org/10.1016/j.tra.2010.02.001}{doi:\nolinkurl{10.1016/j.tra.2010.02.001}}
+
+
+\bibitem[Lyles et~al\mbox{.}(2012)]%
+        {lyles2012safety}
+\bibfield{author}{\bibinfo{person}{Richard~W. Lyles}, \bibinfo{person}{M.~Abrar
+  Siddiqui}, \bibinfo{person}{William~C. Taylor}, \bibinfo{person}{Bilal~Z.
+  Malik}, \bibinfo{person}{Gregory Siviy}, {and} \bibinfo{person}{Tyler Haan}.}
+  \bibinfo{year}{2012}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Safety and Operational Analysis of 4-Lane
+  to 3-Lane Conversions (Road Diets) in {Michigan}}}.
+\newblock \bibinfo{type}{MDOT Research Report} RC-1555.
+  \bibinfo{institution}{Michigan Department of Transportation (prepared by
+  Michigan State University)}, \bibinfo{address}{Lansing, MI}.
+\newblock
+\urldef\tempurl%
+\url{https://rosap.ntl.bts.gov/view/dot/23856}
+\showURL{%
+\tempurl}
+
+
+\bibitem[MacLeod et~al\mbox{.}(2012)]%
+        {macleod2012factors}
+\bibfield{author}{\bibinfo{person}{Kara~E. MacLeod}, \bibinfo{person}{Julia~B.
+  Griswold}, \bibinfo{person}{Lindsay~S. Arnold}, {and}
+  \bibinfo{person}{David~R. Ragland}.} \bibinfo{year}{2012}\natexlab{}.
+\newblock \showarticletitle{Factors Associated with Hit-and-Run Pedestrian
+  Fatalities and Driver Identification}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{45} (\bibinfo{year}{2012}), \bibinfo{pages}{366--372}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2011.08.001}{doi:\nolinkurl{10.1016/j.aap.2011.08.001}}
+
+
+\bibitem[Mannering(2018)]%
+        {mannering2018temporal}
+\bibfield{author}{\bibinfo{person}{Fred Mannering}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Temporal Instability and the Analysis of Highway
+  Accident Data}.
+\newblock \bibinfo{journal}{\emph{Analytic Methods in Accident Research}}
+  \bibinfo{volume}{17} (\bibinfo{year}{2018}), \bibinfo{pages}{1--13}.
+\newblock
+\href{https://doi.org/10.1016/j.amar.2017.10.002}{doi:\nolinkurl{10.1016/j.amar.2017.10.002}}
+
+
+\bibitem[{Michigan Department of Transportation}(2025)]%
+        {mdot2025crosswalk}
+\bibfield{author}{\bibinfo{person}{{Michigan Department of Transportation}}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{SPR-1744}: Examination of Lighting Practices at
+  Crosswalks Corridors}.
+\newblock \bibinfo{howpublished}{Research project summary (completed 31 January
+  2025)}.
+\newblock
+\urldef\tempurl%
+\url{https://www.michigan.gov/mdot/programs/research/research-projects/recently-completed-projects/spr-1744}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accessed 2026-11-29}.
+
+
+\bibitem[{Michigan Department of Transportation} and {Southeast Michigan
+  Council of Governments}(2022)]%
+        {mdot2022complete}
+\bibfield{author}{\bibinfo{person}{{Michigan Department of Transportation}}
+  {and} \bibinfo{person}{{Southeast Michigan Council of Governments}}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{{MDOT} Complete Streets Process Guide for
+  Southeast {Michigan} (Multimodal Tool User Guide)}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport}. \bibinfo{institution}{Southeast
+  Michigan Council of Governments}, \bibinfo{address}{Detroit, MI}.
+\newblock
+\urldef\tempurl%
+\url{https://www.semcog.org/wp-content/uploads/2025/08/MMTCompleteStreetsProcessGuideJan2022.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Montella(2010)]%
+        {montella2010comparative}
+\bibfield{author}{\bibinfo{person}{Alfonso Montella}.}
+  \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{A Comparative Analysis of Hotspot Identification
+  Methods}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{42}, \bibinfo{number}{2} (\bibinfo{year}{2010}),
+  \bibinfo{pages}{571--581}.
+\newblock
+
+
+\bibitem[Mood(2010)]%
+        {mood2010logistic}
+\bibfield{author}{\bibinfo{person}{Carina Mood}.}
+  \bibinfo{year}{2010}\natexlab{}.
+\newblock \showarticletitle{Logistic Regression: Why We Cannot Do What We Think
+  We Can Do, and What We Can Do About It}.
+\newblock \bibinfo{journal}{\emph{European Sociological Review}}
+  \bibinfo{volume}{26}, \bibinfo{number}{1} (\bibinfo{year}{2010}),
+  \bibinfo{pages}{67--82}.
+\newblock
+\href{https://doi.org/10.1093/esr/jcp006}{doi:\nolinkurl{10.1093/esr/jcp006}}
+
+
+\bibitem[Moosavi et~al\mbox{.}(2019)]%
+        {moosavi2019accident}
+\bibfield{author}{\bibinfo{person}{Sobhan Moosavi},
+  \bibinfo{person}{Mohammad~Hossein Samavatian}, \bibinfo{person}{Srinivasan
+  Parthasarathy}, \bibinfo{person}{Radu Teodorescu}, {and}
+  \bibinfo{person}{Rajiv Ramnath}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{Accident Risk Prediction Based on Heterogeneous
+  Sparse Data: New Dataset and Insights}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 27th ACM SIGSPATIAL
+  International Conference on Advances in Geographic Information Systems
+  (SIGSPATIAL '19)}}. \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY,
+  USA}, \bibinfo{pages}{33--42}.
+\newblock
+\href{https://doi.org/10.1145/3347146.3359078}{doi:\nolinkurl{10.1145/3347146.3359078}}
+
+
+\bibitem[Nippani et~al\mbox{.}(2023)]%
+        {nippani2023graph}
+\bibfield{author}{\bibinfo{person}{Abhinav Nippani}, \bibinfo{person}{Dongyue
+  Li}, \bibinfo{person}{Haotian Ju}, \bibinfo{person}{Haris~N. Koutsopoulos},
+  {and} \bibinfo{person}{Hongyang~R. Zhang}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Graph Neural Networks for Road Safety Modeling:
+  Datasets and Evaluations for Accident Analysis}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing Systems
+  36 (NeurIPS 2023), Datasets and Benchmarks Track}}.
+\newblock
+\showeprint[arxiv]{2311.00164}
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2311.00164}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Owens and Sivak(1996)]%
+        {owens1996differentiation}
+\bibfield{author}{\bibinfo{person}{D.~Alfred Owens} {and}
+  \bibinfo{person}{Michael Sivak}.} \bibinfo{year}{1996}\natexlab{}.
+\newblock \showarticletitle{Differentiation of Visibility and Alcohol as
+  Contributors to Twilight Road Fatalities}.
+\newblock \bibinfo{journal}{\emph{Human Factors}} \bibinfo{volume}{38},
+  \bibinfo{number}{4} (\bibinfo{year}{1996}), \bibinfo{pages}{680--689}.
+\newblock
+\href{https://doi.org/10.1518/001872096778827233}{doi:\nolinkurl{10.1518/001872096778827233}}
+
+
+\bibitem[Pawlovich et~al\mbox{.}(2006)]%
+        {pawlovich2006iowa}
+\bibfield{author}{\bibinfo{person}{Michael~D. Pawlovich}, \bibinfo{person}{Wen
+  Li}, \bibinfo{person}{Alicia Carriquiry}, {and} \bibinfo{person}{Tom Welch}.}
+  \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Iowa's Experience with Road Diet Measures: Use of
+  {Bayesian} Approach to Assess Impacts on Crash Frequencies and Crash Rates}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Record: Journal of
+  the Transportation Research Board}} \bibinfo{volume}{1953},
+  \bibinfo{number}{1} (\bibinfo{year}{2006}), \bibinfo{pages}{163--171}.
+\newblock
+\href{https://doi.org/10.1177/0361198106195300119}{doi:\nolinkurl{10.1177/0361198106195300119}}
+
+
+\bibitem[Santos et~al\mbox{.}(2022)]%
+        {santos2022literature}
+\bibfield{author}{\bibinfo{person}{Kenny Santos}, \bibinfo{person}{Jo{\~a}o~P.
+  Dias}, {and} \bibinfo{person}{Concei{\c{c}}{\~a}o Amado}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{A Literature Review of Machine Learning Algorithms
+  for Crash Injury Severity Prediction}.
+\newblock \bibinfo{journal}{\emph{Journal of Safety Research}}
+  \bibinfo{volume}{80} (\bibinfo{year}{2022}), \bibinfo{pages}{254--269}.
+\newblock
+\href{https://doi.org/10.1016/j.jsr.2021.12.007}{doi:\nolinkurl{10.1016/j.jsr.2021.12.007}}
+
+
+\bibitem[Savolainen and Ghosh(2008)]%
+        {savolainen2008examination}
+\bibfield{author}{\bibinfo{person}{Peter Savolainen} {and}
+  \bibinfo{person}{Indrajit Ghosh}.} \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Examination of Factors Affecting Driver Injury
+  Severity in {Michigan's} Single-Vehicle--Deer Crashes}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Record}}
+  \bibinfo{volume}{2078}, \bibinfo{number}{1} (\bibinfo{year}{2008}),
+  \bibinfo{pages}{17--25}.
+\newblock
+\href{https://doi.org/10.3141/2078-03}{doi:\nolinkurl{10.3141/2078-03}}
+
+
+\bibitem[Savolainen et~al\mbox{.}(2011)]%
+        {savolainen2011statistical}
+\bibfield{author}{\bibinfo{person}{Peter~T. Savolainen},
+  \bibinfo{person}{Fred~L. Mannering}, \bibinfo{person}{Dominique Lord}, {and}
+  \bibinfo{person}{Mohammed~A. Quddus}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{The Statistical Analysis of Highway Crash-Injury
+  Severities: A Review and Assessment of Methodological Alternatives}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{43}, \bibinfo{number}{5} (\bibinfo{year}{2011}),
+  \bibinfo{pages}{1666--1676}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2011.03.025}{doi:\nolinkurl{10.1016/j.aap.2011.03.025}}
+
+
+\bibitem[Siddiqui et~al\mbox{.}(2006)]%
+        {siddiqui2006crossing}
+\bibfield{author}{\bibinfo{person}{Naved~A. Siddiqui}, \bibinfo{person}{Xuehao
+  Chu}, {and} \bibinfo{person}{Martin Guttenplan}.}
+  \bibinfo{year}{2006}\natexlab{}.
+\newblock \showarticletitle{Crossing Locations, Light Conditions, and
+  Pedestrian Injury Severity}.
+\newblock \bibinfo{journal}{\emph{Transportation Research Record}}
+  \bibinfo{volume}{1982}, \bibinfo{number}{1} (\bibinfo{year}{2006}),
+  \bibinfo{pages}{141--149}.
+\newblock
+\href{https://doi.org/10.1177/0361198106198200118}{doi:\nolinkurl{10.1177/0361198106198200118}}
+
+
+\bibitem[{Southeast Michigan Council of Governments}(2023)]%
+        {semcog2023southeast}
+\bibfield{author}{\bibinfo{person}{{Southeast Michigan Council of
+  Governments}}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Southeast {Michigan} Transportation Safety
+  Plan}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport}. \bibinfo{institution}{Southeast
+  Michigan Council of Governments}, \bibinfo{address}{Detroit, MI}.
+\newblock
+\urldef\tempurl%
+\url{https://www.semcog.org/wp-content/uploads/2025/08/SoutheastMichiganTransportationSafetyPlan_June2023.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Sullivan(2011)]%
+        {sullivan2011trends}
+\bibfield{author}{\bibinfo{person}{John~M. Sullivan}.}
+  \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Trends and Characteristics of Animal-Vehicle
+  Collisions in the {United States}}.
+\newblock \bibinfo{journal}{\emph{Journal of Safety Research}}
+  \bibinfo{volume}{42}, \bibinfo{number}{1} (\bibinfo{year}{2011}),
+  \bibinfo{pages}{9--16}.
+\newblock
+\href{https://doi.org/10.1016/j.jsr.2010.11.002}{doi:\nolinkurl{10.1016/j.jsr.2010.11.002}}
+
+
+\bibitem[Sullivan and Flannagan(2002)]%
+        {sullivan2002role}
+\bibfield{author}{\bibinfo{person}{John~M. Sullivan} {and}
+  \bibinfo{person}{Michael~J. Flannagan}.} \bibinfo{year}{2002}\natexlab{}.
+\newblock \showarticletitle{The Role of Ambient Light Level in Fatal Crashes:
+  Inferences from Daylight Saving Time Transitions}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{34}, \bibinfo{number}{4} (\bibinfo{year}{2002}),
+  \bibinfo{pages}{487--498}.
+\newblock
+\href{https://doi.org/10.1016/S0001-4575(01)00046-X}{doi:\nolinkurl{10.1016/S0001-4575(01)00046-X}}
+
+
+\bibitem[Uttley and Fotios(2017)]%
+        {uttley2017effect}
+\bibfield{author}{\bibinfo{person}{Jim Uttley} {and} \bibinfo{person}{Steve
+  Fotios}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{The Effect of Ambient Light Condition on Road
+  Traffic Collisions Involving Pedestrians on Pedestrian Crossings}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{108} (\bibinfo{year}{2017}), \bibinfo{pages}{189--200}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2017.09.005}{doi:\nolinkurl{10.1016/j.aap.2017.09.005}}
+
+
+\bibitem[Wahab and Jiang(2019)]%
+        {wahab2019comparative}
+\bibfield{author}{\bibinfo{person}{Lukuman Wahab} {and} \bibinfo{person}{Haobin
+  Jiang}.} \bibinfo{year}{2019}\natexlab{}.
+\newblock \showarticletitle{A Comparative Study on Machine Learning Based
+  Algorithms for Prediction of Motorcycle Crash Severity}.
+\newblock \bibinfo{journal}{\emph{PLOS ONE}} \bibinfo{volume}{14},
+  \bibinfo{number}{4} (\bibinfo{year}{2019}), \bibinfo{pages}{e0214966}.
+\newblock
+\href{https://doi.org/10.1371/journal.pone.0214966}{doi:\nolinkurl{10.1371/journal.pone.0214966}}
+
+
+\bibitem[Wanvik(2009)]%
+        {wanvik2009effects}
+\bibfield{author}{\bibinfo{person}{Per~Ole Wanvik}.}
+  \bibinfo{year}{2009}\natexlab{}.
+\newblock \showarticletitle{Effects of Road Lighting: An Analysis Based on
+  {Dutch} Accident Statistics 1987--2006}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{41}, \bibinfo{number}{1} (\bibinfo{year}{2009}),
+  \bibinfo{pages}{123--128}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2008.10.003}{doi:\nolinkurl{10.1016/j.aap.2008.10.003}}
+
+
+\bibitem[Wen et~al\mbox{.}(2021)]%
+        {wen2021applications}
+\bibfield{author}{\bibinfo{person}{Xiao Wen}, \bibinfo{person}{Yuanchang Xie},
+  \bibinfo{person}{Liming Jiang}, \bibinfo{person}{Ziyuan Pu}, {and}
+  \bibinfo{person}{Tingjian Ge}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Applications of Machine Learning Methods in Traffic
+  Crash Severity Modelling: Current Status and Future Directions}.
+\newblock \bibinfo{journal}{\emph{Transport Reviews}} \bibinfo{volume}{41},
+  \bibinfo{number}{6} (\bibinfo{year}{2021}), \bibinfo{pages}{855--879}.
+\newblock
+\href{https://doi.org/10.1080/01441647.2021.1954108}{doi:\nolinkurl{10.1080/01441647.2021.1954108}}
+
+
+\bibitem[Yamamoto et~al\mbox{.}(2008)]%
+        {yamamoto2008underreporting}
+\bibfield{author}{\bibinfo{person}{Toshiyuki Yamamoto}, \bibinfo{person}{Junpei
+  Hashiji}, {and} \bibinfo{person}{Venkataraman~N. Shankar}.}
+  \bibinfo{year}{2008}\natexlab{}.
+\newblock \showarticletitle{Underreporting in Traffic Accident Data, Bias in
+  Parameters and the Structure of Injury Severity Models}.
+\newblock \bibinfo{journal}{\emph{Accident Analysis \& Prevention}}
+  \bibinfo{volume}{40}, \bibinfo{number}{4} (\bibinfo{year}{2008}),
+  \bibinfo{pages}{1320--1329}.
+\newblock
+\href{https://doi.org/10.1016/j.aap.2007.10.016}{doi:\nolinkurl{10.1016/j.aap.2007.10.016}}
+
+
+\bibitem[Yuan et~al\mbox{.}(2018)]%
+        {yuan2018hetero}
+\bibfield{author}{\bibinfo{person}{Zhuoning Yuan}, \bibinfo{person}{Xun Zhou},
+  {and} \bibinfo{person}{Tianbao Yang}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{{Hetero-ConvLSTM}: A Deep Learning Approach to
+  Traffic Accident Prediction on Heterogeneous Spatio-Temporal Data}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 24th ACM SIGKDD International
+  Conference on Knowledge Discovery \& Data Mining (KDD '18)}}.
+  \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{984--992}.
+\newblock
+\href{https://doi.org/10.1145/3219819.3219922}{doi:\nolinkurl{10.1145/3219819.3219922}}
+
+
+\end{thebibliography}

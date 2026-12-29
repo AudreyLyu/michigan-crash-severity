@@ -1,0 +1,42 @@
+\section{Night, Darkness and Severity (RQ1)}
+\label{sec:night}
+
+\begin{figure}[t]
+\includegraphics{figures/fig7_night.pdf}
+\caption{\textbf{Night crashes are more than twice as likely to be severe, and recorded circumstances explain only part of the gap.} (a) Severe (K/A) share of crashes by hour, with night shaded. (b) Share of the gap between night and midday attributed to each group of circumstances; negative values hide part of the gap. Filled: seven counties; open: Detroit.}
+\Description{Left: the K/A share by hour of day is lowest around 8 and 9 in the morning at about 1 percent, rises in the evening and peaks after midnight at about 4.3 percent regionally and 4.9 percent in Detroit. Right: horizontal bars of the share of the night gap carried by darkness, crash type, impairment, road users, speed limit and surface, and hit-and-run.}
+\label{fig:night}
+\end{figure}
+
+\subsection{Night crashes are more than twice as likely to be severe}
+\label{sec:h1}
+The share of crashes that are severe follows the clock (Figure~\ref{fig:night}a). In Detroit it rises from \NLowShare\% around 9 a.m.\ to \NOneShare\% around 1 a.m. Over the whole night \KAShareNightDetroit\% of Detroit's crashes are severe, against \KAShareMiddayDetroit\% at midday, and the night hours hold \NightPctCrashesDetroit\% of the city's crashes but \NightPctFatalDetroit\% of its fatal ones. With controls for weekend, year and county, the odds of a severe outcome are \KHBTotalORRegion{} times as high at night as at midday in the seven counties and \KHBTotalORDetroit{} times as high in Detroit.
+
+\subsection{Violent collisions, impairment and darkness explain part of the gap}
+\label{sec:h2}
+Night crashes are of a more violent kind. In Detroit \NSingleNight\% of them involve a single vehicle, against \NSingleMid\% at midday, and such crashes are severe \NSingleSev\% of the time, compared with about \NRearSev\% for rear-end and sideswipe crashes. They also involve more impairment: across the region, police recorded alcohol or drugs in \NImpNightReg\% of severe night crashes and in \NImpMidReg\% of severe midday crashes. The decomposition weighs these circumstances against each other (Figure~\ref{fig:night}b). In the seven counties the type of collision accounts for \KHBCtypeRegion\% of the gap, impairment for \KHBImpairRegion\% and darkness for \KHBDarkRegion\%. In Detroit darkness carries the largest share (\KHBDarkDetroit\%), followed by the type of collision (\KHBCtypeDetroit\%). Hit-and-run has a negative share, because these crashes are more common at night but are recorded as severe less often, plausibly because injuries are missed when a driver flees~\cite{macleod2012factors}.
+
+All circumstances together explain \KHBExplainedRegion\% \KHBExplainedRegionCI{} of the gap in the region and \KHBExplainedDetroit\% \KHBExplainedDetroitCI{} in Detroit on the odds scale. On the probability scale the shares are \KHBAMEExplainedRegion\% and \KHBAMEExplainedDetroit\%, with the same ordering of the groups. A substantial part of the night gap therefore lies outside the police report, which does not contain, for example, the speed at which vehicles were traveling.
+
+\subsection{At the same clock hour, darkness matters for pedestrians}
+\label{sec:h3}
+
+\begin{figure}[t]
+\includegraphics{figures/fig2_darkness.pdf}
+\caption{\textbf{Darkness is associated with more severe crashes for pedestrians, and a pooled model hides it.} Odds ratios of a severe outcome; values above 1 mean more severe in the dark. Top: the pooled regional model for unlit darkness against daylight, without (red) and with (blue) a deer indicator. Middle: darkness against daylight at the same clock hour, and within 21 days of a daylight-saving transition. Bottom: unlit against lit places, pedestrians in the dark.}
+\Description{Forest plot of odds ratios on a log scale for the seven counties and Detroit. The pooled model gives 0.91 without and 1.15 with a deer indicator. At the same clock hour pedestrian crashes have odds ratios near 1.7 and 2.2; other crashes are slightly below 1. Unlit against lit locations for pedestrians are above 1.}
+\label{fig:dark}
+\end{figure}
+
+Holding the clock fixed separates pedestrians from everyone else (Figure~\ref{fig:dark}). In hours that are light in summer and dark in winter, a crash with a pedestrian is severe \NLightPedReg\% of the time in daylight and \NDarkPedReg\% in darkness. The adjusted odds ratio is \DarkPedRegion{} in the seven counties and \DarkPedDetroit{} in Detroit. It is \DarkPedDSTRegion{} within three weeks of a daylight-saving transition, the comparison that depends least on seasonal differences. Crashes without a pedestrian show no increase, and in the seven counties their odds are slightly lower in darkness (\DarkNonPedRegion). Street lighting points in the same direction. Among pedestrians hit in the dark, the odds of a severe outcome are \DarkUnlitRegion{} times as high in unlit as in lit places, with a similar but imprecise estimate in Detroit (\DarkUnlitDetroit).
+
+The group is small but carries much of the harm: pedestrians are involved in \NPedPctCrashDet\% of Detroit's crashes, in \NPedPctSevereDet\% of the severe ones and in \NPedPctFatalDet\% of the fatal ones.
+
+\subsection{Deer crashes reverse the sign of darkness in a pooled model}
+\label{sec:deer}
+A regional severity model without these distinctions reaches the opposite conclusion. It estimates that crashes in unlit darkness are \emph{less} severe than crashes in daylight, with an odds ratio of \DeerUnlitA. The reason is the mixture of crashes on unlit roads. Collisions with deer make up \PctDeerOfUnlit\% of crashes in unlit darkness and are severe in only \PctDeerKA\% of cases, so they lower the average severity of dark roads without saying anything about light. A single deer indicator reverses the estimate to \DeerUnlitB. We repeated the test for \NScanIndicators{} crash characteristics, including motorcycles, snow and single-vehicle crashes, and only deer changes the sign.
+
+In Detroit, where deer crashes are almost absent (\NDeerDetroit{} in ten years), a raw comparison misleads for another reason. Between 9 p.m.\ and 4 a.m., crashes under street lights are severe slightly more often than crashes on unlit streets (\NLitShare\% against \NUnlitShare\%). Lit crashes occur more often on arterial streets, where crashes are more severe with or without light.
+
+\paragraph{Answer to RQ1.}
+Night crashes are more severe, with more than twice the odds of midday crashes. More violent collisions, impairment and darkness explain part of the difference, and darkness itself matters for pedestrians rather than for crashes in general.

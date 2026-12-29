@@ -1,0 +1,6 @@
+step,segments,segment_years,miles,crashes,ka
+segments linked to exactly one screen line,58042,,,,
+excluded: freeway/expressway (NFC 1-2),369,,,,
+excluded: ramp,241,,,,
+excluded: zero modeled lane volume,1193,,,,
+corridor frame,56239,562390.0,6816.08785,855769.0,14828.0

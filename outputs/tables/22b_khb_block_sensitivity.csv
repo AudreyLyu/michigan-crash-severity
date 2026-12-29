@@ -1,0 +1,11 @@
+scope,spec,n,explained_pct,ame_explained_pct,dropped,Darkness (lighting code),"Impairment (alcohol, drugs)",Vulnerable road users,Crash type,"Road (speed limit, surface)",Hit-and-run (reporting)
+Detroit,main,241807,31.445,44.169,none,21.007,6.638,3.3125,13.001,-3.0516,-9.4619
+Detroit,fatal only (K),241807,42.154,60.825,ctype_code10,33.093,6.257,2.7605,9.4058,-4.4479,-4.9144
+Detroit,excl. hit-and-run,160604,37.285,47.357,none,13.062,8.9936,1.513,16.535,-2.8194,
+Detroit,excl. 2020-2021,193368,31.972,45.667,none,20.471,7.0404,3.5694,13.586,-2.7698,-9.9249
+Detroit,without darkness block,241807,10.437,25.105,none,,6.6757,3.3,13.015,-3.1932,-9.3604
+Seven counties,main,1323802,43.955,64.039,none,13.679,17.479,3.7876,22.306,-2.1126,-11.184
+Seven counties,fatal only (K),1323802,60.596,78.884,none,34.605,12.322,2.8318,19.888,-2.9298,-6.1194
+Seven counties,excl. hit-and-run,1110997,54.358,69.965,none,10.081,18.033,2.4749,23.98,-0.21161,
+Seven counties,excl. 2020-2021,1093884,44.488,65.382,none,13.487,17.689,4.0179,22.605,-1.6905,-11.621
+Seven counties,without darkness block,1323802,30.217,54.147,none,,17.517,3.7762,22.293,-2.1888,-11.18

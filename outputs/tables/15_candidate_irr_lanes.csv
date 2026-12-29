@@ -1,0 +1,5 @@
+outcome,log_lanes,irr_candidate,lo,hi,lanes_coef
+crashes_all,False,1.4215,1.3347,1.5138,
+crashes_all,True,1.1071,1.0452,1.1726,0.96916
+ka_all,False,1.467,1.3399,1.6062,
+ka_all,True,1.1471,1.0562,1.2458,0.8411

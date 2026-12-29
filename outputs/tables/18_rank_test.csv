@@ -1,0 +1,55 @@
+model,scope,setting,budget,cv_mean,capture
+"EB, all crashes",Seven counties,all candidates,0.1,0.37614,0.32572
+"EB, all crashes",Seven counties,all candidates,0.2,0.37614,0.49832
+"EB, all crashes",Seven counties,within category 1,0.1,0.37614,0.14639
+"EB, all crashes",Detroit,all candidates,0.1,0.37614,0.34725
+"EB, all crashes",Detroit,all candidates,0.2,0.37614,0.5222
+"EB, all crashes",Detroit,within category 1,0.1,0.37614,0.18117
+GBM-Poisson (K/A),Seven counties,all candidates,0.1,0.46244,0.31936
+GBM-Poisson (K/A),Seven counties,all candidates,0.2,0.46244,0.51629
+GBM-Poisson (K/A),Seven counties,within category 1,0.1,0.46244,0.14564
+GBM-Poisson (K/A),Detroit,all candidates,0.1,0.46244,0.34458
+GBM-Poisson (K/A),Detroit,all candidates,0.2,0.46244,0.52575
+GBM-Poisson (K/A),Detroit,within category 1,0.1,0.46244,0.17229
+"GBM-Poisson (K/A, EB offset)",Seven counties,all candidates,0.1,0.45229,0.3246
+"GBM-Poisson (K/A, EB offset)",Seven counties,all candidates,0.2,0.45229,0.50693
+"GBM-Poisson (K/A, EB offset)",Seven counties,within category 1,0.1,0.45229,0.14676
+"GBM-Poisson (K/A, EB offset)",Detroit,all candidates,0.1,0.45229,0.34014
+"GBM-Poisson (K/A, EB offset)",Detroit,all candidates,0.2,0.45229,0.51421
+"GBM-Poisson (K/A, EB offset)",Detroit,within category 1,0.1,0.45229,0.17229
+MLP-Poisson,Seven counties,all candidates,0.1,0.44366,0.33021
+MLP-Poisson,Seven counties,all candidates,0.2,0.44366,0.52153
+MLP-Poisson,Seven counties,within category 1,0.1,0.44366,0.15238
+MLP-Poisson,Detroit,all candidates,0.1,0.44366,0.36057
+MLP-Poisson,Detroit,all candidates,0.2,0.44366,0.53819
+MLP-Poisson,Detroit,within category 1,0.1,0.44366,0.19094
+GNN-Poisson,Seven counties,all candidates,0.1,0.44163,0.34332
+GNN-Poisson,Seven counties,all candidates,0.2,0.44163,0.53014
+GNN-Poisson,Seven counties,within category 1,0.1,0.44163,0.15013
+GNN-Poisson,Detroit,all candidates,0.1,0.44163,0.35258
+GNN-Poisson,Detroit,all candidates,0.2,0.44163,0.53641
+GNN-Poisson,Detroit,within category 1,0.1,0.44163,0.19716
+GBM-DF,Seven counties,all candidates,0.1,0.4401,0.32422
+GBM-DF,Seven counties,all candidates,0.2,0.4401,0.51778
+GBM-DF,Seven counties,within category 1,0.1,0.4401,0.14302
+GBM-DF,Detroit,all candidates,0.1,0.4401,0.31439
+GBM-DF,Detroit,all candidates,0.2,0.4401,0.52842
+GBM-DF,Detroit,within category 1,0.1,0.4401,0.1794
+MLP-DF,Seven counties,all candidates,0.1,0.41269,0.30251
+MLP-DF,Seven counties,all candidates,0.2,0.41269,0.49045
+MLP-DF,Seven counties,within category 1,0.1,0.41269,0.14601
+MLP-DF,Detroit,all candidates,0.1,0.41269,0.31261
+MLP-DF,Detroit,all candidates,0.2,0.41269,0.5
+MLP-DF,Detroit,within category 1,0.1,0.41269,0.18028
+GBM-Poisson (all crashes),Seven counties,all candidates,0.1,0.40153,0.33808
+GBM-Poisson (all crashes),Seven counties,all candidates,0.2,0.40153,0.51217
+GBM-Poisson (all crashes),Seven counties,within category 1,0.1,0.40153,0.15088
+GBM-Poisson (all crashes),Detroit,all candidates,0.1,0.40153,0.35879
+GBM-Poisson (all crashes),Detroit,all candidates,0.2,0.40153,0.54085
+GBM-Poisson (all crashes),Detroit,within category 1,0.1,0.40153,0.18472
+GNN-DF,Seven counties,all candidates,0.1,0.36599,0.29577
+GNN-DF,Seven counties,all candidates,0.2,0.36599,0.46387
+GNN-DF,Seven counties,within category 1,0.1,0.36599,0.13328
+GNN-DF,Detroit,all candidates,0.1,0.36599,0.29396
+GNN-DF,Detroit,all candidates,0.2,0.36599,0.48579
+GNN-DF,Detroit,within category 1,0.1,0.36599,0.15897

@@ -1,0 +1,28 @@
+\section{Introduction}
+\label{sec:intro}
+
+Between 1 and 2 a.m., Detroit police recorded \NOneCrashes{} crashes in ten years, fewer than half of the \NFourCrashes{} they recorded between 4 and 5 p.m., yet more of the night crashes killed or seriously injured someone (\NOneSevere{} against \NFourSevere). Such \emph{severe} crashes, coded K (killed) or A (suspected serious injury) on police reports and labeled K/A in our figures, are the ones that Michigan's safety plans set out to prevent~\cite{semcog2023southeast}. They are rare and unevenly spread: Detroit has \PctCrashesInDetroit\% of the crashes in the seven counties of the Southeast Michigan Council of Governments (SEMCOG) but \PctKAInDetroit\% of the severe ones.
+
+Agencies turn crash data into three decisions: where to add street lighting, which roads to redesign, and how to respond once a crash is reported. This paper asks the question behind each of them.
+\begin{itemize}
+\item \textbf{RQ1 (night).} Are night crashes more severe, and why?
+\item \textbf{RQ2 (roads).} Which road features go with more crashes?
+\item \textbf{RQ3 (prediction).} How early can severity be known?
+\end{itemize}
+
+Each question already has an established tool. Regression models of crash severity estimate how darkness, alcohol and road users change the outcome of a crash~\cite{savolainen2011statistical,siddiqui2006crossing}. Planning agencies screen their networks for roads with more lanes than their traffic needs, which are candidates for a \emph{road diet} that removes a lane~\cite{mdot2022complete,iowadot2017statewide}, and machine-learning models predict severity from the fields of the police report~\cite{santos2022literature,jeong2018classification}. These tools are sound for the questions they were built to answer, but they are often read as answers to a different one.
+
+Figure~\ref{fig:teaser} shows what goes wrong. A severity model fitted to a whole region describes the average crash on an unlit road, and in Southeast Michigan more than a quarter of those crashes are collisions with deer that rarely hurt anyone, so the model seems to say that dark roads are safe. A capacity screen finds the roads where a lane can be spared, which are the quietest ones, and when it is read as a list of priorities it sends money to places where few people are hurt. A severity model that reads the police report explains crashes that have already happened, and when it is read as a forecast it promises a foresight that no planner has.
+
+The three failures share one cause: the comparison behind the statistic is not the comparison the decision needs. We therefore rebuild each comparison on \NCrashesMillion{} million crashes linked to the regional road network. For lighting, we compare crashes at the same hour of the day in darkness and in daylight, separately for pedestrians and for other crashes. For road redesign, we compare roads at equal traffic and test the road-diet screen against the severe crashes that happened after the choice would have been made. For prediction, we refit the same model with the information available before the crash, when it is reported, and after the investigation.
+
+The rebuilt comparisons change the advice. Night crashes have \KHBTotalORRegionPt{} times the odds of a severe outcome of midday crashes, and darkness itself contributes to this for pedestrians rather than for crashes in general. Severe crashes concentrate on Detroit's roads and on state highways, not on poor pavement, and ranking road-diet candidates by crash history reaches almost five times as many later severe crashes as the screen's own order. Before a crash, only \ASFZeroRegion\% of a severity model's skill is available. Earlier studies have compared equal clock hours to isolate darkness~\cite{sullivan2002role,johansson2009new} and have ranked sites by crash history~\cite{hauer2002estimating,cheng2008new}, whereas we use these designs to audit the statistics that agencies act on.
+
+Our contributions are:
+\begin{itemize}
+\item an estimate of the night gap in severity and its sources, and the finding that deer crashes reverse the apparent effect of unlit darkness in regional models (Section~\ref{sec:night});
+\item a comparison of road features at equal traffic, and the first test, to our knowledge, of a road-diet screen against the severe crashes that followed (Section~\ref{sec:roads});
+\item a measurement of how much of crash severity is knowable at each stage, together with crash-count models tested on later years, unseen routes and other places (Section~\ref{sec:prediction});
+\item a reproducible linkage of four public datasets that supports all three analyses (Section~\ref{sec:data}).
+\end{itemize}
+The questions correspond to five hypotheses, H1 to H5, that were written down before the analysis. They label the figures and receive their verdicts in Table~\ref{tab:hyp}.

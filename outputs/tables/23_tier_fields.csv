@@ -1,0 +1,28 @@
+tier,field
+"T0 ex-ante (road, time, calendar)",HOUR
+"T0 ex-ante (road, time, calendar)",weekend
+"T0 ex-ante (road, time, calendar)",month
+"T0 ex-ante (road, time, calendar)",sun_elev
+"T0 ex-ante (road, time, calendar)",ROADLANES
+"T0 ex-ante (road, time, calendar)",spd
+"T0 ex-ante (road, time, calendar)",county
+"T0 ex-ante (road, time, calendar)",detroit
+"T0 ex-ante (road, time, calendar)",road_nfc
+"T0 ex-ante (road, time, calendar)",road_legalsystem
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",INTR_INVL_IND
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",PEDESTRIAN
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",BICYCLE
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",MOTORCYCLE
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",DEER
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",HITNRUN
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",YOUNG
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",ELDERLY
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",light
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",wx
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",surf
+"T1 at notification (+ conditions, crash type, road users, hit-and-run, driver age)",ctype
+T2 after investigation (+ recorded behaviour),ALCOHOL
+T2 after investigation (+ recorded behaviour),DRUG
+T2 after investigation (+ recorded behaviour),SPEEDING
+T2 after investigation (+ recorded behaviour),DISTRACTED
+T2 after investigation (+ recorded behaviour),UNBELTED

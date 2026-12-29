@@ -1,0 +1,17 @@
+item,n,ka
+crash reports 2016-2025,1324813,21947
+valid hour (severity population),1323802,21935
+road assignment: link identifier,924,21
+road assignment: location,50,1
+road assignment: milepoint order,728,26
+road assignment: no route or milepoint,12845,231
+road assignment: only candidate,1306341,21587
+road assignment: outside every segment,3925,81
+road-diet screen: no accepted segment,16770,312
+road-diet screen: segment not on the screen,418594,6299
+road-diet screen: segment on one screen line,863582,14988
+road-diet screen: segment on multiple screen lines,25867,348
+pavement prior-year: conflicting ratings,563,15
+pavement prior-year: no rating interval,51776,887
+pavement prior-year: rated,1187633,19776
+pavement prior-year: unrated,84841,1269
