@@ -12,7 +12,7 @@ import pandas as pd  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 T, DOCS = ROOT / "outputs" / "tables", ROOT / "docs"
-ACC, MARK, GREY, INK, SOFT = "#0b6b61", "#c2492f", "#aab5bd", "#13263a", "#566370"
+ACC, MARK, GREY, INK, SOFT = "#1d35f0", "#e8321a", "#a9a9bf", "#12123a", "#5b5b74"
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"], "font.size": 11, "axes.spines.top": False,
                      "axes.spines.right": False, "axes.edgecolor": SOFT, "axes.labelcolor": INK, "xtick.color": SOFT, "ytick.color": INK, "text.color": INK, "svg.fonttype": "path"})
 
